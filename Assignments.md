@@ -1,1 +1,1 @@
-* Assignment 1
+* Assignment 1: Assigned 1/26, due 2/6
