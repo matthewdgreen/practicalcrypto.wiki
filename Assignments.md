@@ -1,1 +1,3 @@
-* Assignment 1: Assigned 1/26, due 2/6
+###Assignment 1
+* Assigned: in class, 1/26
+* Due: 11:59pm, 2/6
