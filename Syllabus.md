@@ -1,4 +1,4 @@
-_Syllabus is subject to radical & arbitrary change. Reading assignments are due prior to beginning of each class._
+_Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of each class._
 
 ###1/26: Introduction   
 * Assignment 1 is out
@@ -37,54 +37,39 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ###3/2: Protocols II
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
 
-###3/5: TBD, Review
+###3/5: Bitcoin
+* [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
 
 ###3/9: Midterm Exam (tentative)
 
 ###3/11: RFID Presentation
 
-###3/16: SPRING BREAK
-###3/18: SPRING BREAK
+###3/16 & 3/18: No class, spring break
 
-Reverse Engineering Software I [Slides]
+###3/23: Reverse Engineering Software I
+* Biondi, Desclaux: Silver Needle in the Skype (2006, REing of Skype binary)
 
-Burrows, Abadi and Needham: A Logic of Authentication
-Berson: Security Evaluation of Skype (optional, 2005, conducted at Skype’s request)
-Edwards: A technical description of the Content Scrambling System (CSS)
-Biondi, Desclaux: Silver Needle in the Skype (2006, REing of Skype binary)
-Murdoch: Hot or Not -- Revealing Hidden Services by their Clock Skew
-(optional --- mentioned in class, may have implications for Skype supernodes)
+###3/25: Digital Rights Management I
+* [Lawson: Designing and Attacking DRM](http://www.slideshare.net/rootlabs/designing-and-attacking-drm-rsa-2008)
 
-3/17    Digital Rights Management I [Slides]
+###3/30: Digital Rights Management II
+* [Steil: 17 Mistakes Microsoft Made in the XBox Security](http://events.ccc.de/congress/2005/fahrplan/attachments/591-paper_xbox.pdf)
 
-This is the midterm from Spring 2010: (PDF).  Note that there are several questions related to proofs of security that we have not covered so far in the semester.
+###4/1: Provable Security I
+* Reading: [Bellare, Practice-Oriented Provable Security](http://cseweb.ucsd.edu/~mihir/papers/pops.pdf)
 
-3/22    (no class) Spring break!
-3/24    (no class)
+###4/6: Provable Security II
+* Reading: [Kohno: Breaking and Repairing SSH](http://homes.cs.washington.edu/~yoshi/papers/SSH/)
 
-3/29    Sam Small guest lecture (At TCC)
-3/31    Review/Digital Rights Management II [Slides]
-Lawson: Designing and Attacking DRM (slides)
-Henry, Sui, Zhong: Overview of AACS --- and full AACS Spec (optional, for reference)
+###4/8: Provable Security III
 
-4/5    Midterm
-4/7    DRM III
+###4/13: Mobile telephony Security
+* Reading: Anderson, [Chapter on Telecom Security](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c20.pdf)
 
-4/12    Provable Security I
-Reading:
-Bellare: Practice-Oriented Provable Security
-Kohno: Breaking and Repairing SSH
-
-4/14   Provable Security II
-
-4/19    Provable Security III [Slides]
-4/21    Review, GSM Security [Slides]
-Anderson: Chapter on Telecom Security
-Steil: 17 Mistakes Microsoft Made in the XBox Security
-
-4/26    Quantum Cryptography [Slides]
+4/15: Quantum Cryptography
 Bernstein: An Introduction to post-Quantum Cryptography
+
 4/28   TBA
 
-5/3      Presentations
+4/2     Presentations
 5/5      Presentations
