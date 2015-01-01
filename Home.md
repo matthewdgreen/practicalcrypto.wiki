@@ -5,6 +5,6 @@ Spring 2015
 Instructor: Matthew Green  
 
 * [[Syllabus]]
-* Assignments
-* Reading List
+* [[Assignments]]
+* [[Reading List]]
 * Student Project Ideas
