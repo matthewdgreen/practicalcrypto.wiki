@@ -8,22 +8,21 @@
 * Reading: Anderson (Security Engineering), Chapter entitled “Cryptography”:
 “Asymmetric Crypto Primitives” (5.7 in online version). 
  
-###2/4: Software Security 1
+###2/4: Software Security I
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
 * Assignment 1 is due on Friday, 2/6
 
-2/15   Software Securty 2 & Physical Security [Slides]
-Reading: Anderson, Physical Tamper Resistance
-2/17    Physical Security 2 [Slides]
-Reading: Kocher: Timing attack on RSA & DL systems
-              Lawson: Preventing Cache Timing Attacks
-Assignment 1 is out.
+###2/9: Software Securty II & Physical Security
+* Reading: Anderson, Physical Tamper Resistance
 
-2/22    Side Channel Attacks [Slides]
-Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
-2/24    TBA
+###2/11: Physical Security III
+* Reading: Kocher, Timing attack on RSA & DL systems
+* Reading: Lawson, Preventing Cache Timing Attacks
 
-3/1     Review & Physical Security II
+###2/16: Side Channel Attacks
+* Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
+
+###2/18: Review & Physical Security II
 Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
               SafeNet Inc.: A response by SafeNet Inc.
 3/3     RFID Presentation [Slides]
