@@ -42,12 +42,12 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
 ###3/9: Midterm Exam (tentative)
 
-###3/11: RFID Presentation
+###3/11: Attacking and Defending RFIDs
 
 ###3/16 & 3/18: No class, spring break
 
 ###3/23: Reverse Engineering Software I
-* Biondi, Desclaux: Silver Needle in the Skype (2006, REing of Skype binary)
+* Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
 
 ###3/25: Digital Rights Management I
 * [Lawson: Designing and Attacking DRM](http://www.slideshare.net/rootlabs/designing-and-attacking-drm-rsa-2008)
@@ -66,10 +66,11 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ###4/13: Mobile telephony Security
 * Reading: Anderson, [Chapter on Telecom Security](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c20.pdf)
 
-4/15: Quantum Cryptography
-Bernstein: An Introduction to post-Quantum Cryptography
+###4/15: Quantum Cryptography
+Bernstein: [An Introduction to post-Quantum Cryptography](http://www.e-reading.link/bookreader.php/135832/Post_Quantum_Cryptography.pdf)
 
-4/28   TBA
+###4/20: TBD
+###4/22: TBD
 
-4/2     Presentations
-5/5      Presentations
+###4/27: Project presentations
+###4:29: Project presentations
