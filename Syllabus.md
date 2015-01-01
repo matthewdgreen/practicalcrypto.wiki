@@ -32,14 +32,22 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ###2/23: Random Number Generation
 
 ###2/25: Protocols I
+* Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
 ###3/2: Protocols II
-* Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
 
-###3/5: RFID Presentation
+###3/5: TBD, Review
 
-3/15     Reverse Engineering Software I [Slides]
+###3/9: Midterm Exam (tentative)
+
+###3/11: RFID Presentation
+
+###3/16: SPRING BREAK
+###3/18: SPRING BREAK
+
+Reverse Engineering Software I [Slides]
+
 Burrows, Abadi and Needham: A Logic of Authentication
 Berson: Security Evaluation of Skype (optional, 2005, conducted at Skype’s request)
 Edwards: A technical description of the Content Scrambling System (CSS)
