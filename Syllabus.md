@@ -1,30 +1,34 @@
+_Syllabus is subject to radical & arbitrary change. Reading assignments are due prior to beginning of each class._
+
 ###1/26: Introduction   
 * Assignment 1 is out
 
 ###1/28: Crypto I (Symmetric crypto)
-* Reading: Anderson (Security Engineering), Chapter entitled “Cryptography”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
+* Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
 
 ###2/2: Crypto II (Symmetric crypto cont’d, Public-key crypto)
-* Reading: Anderson (Security Engineering), Chapter entitled “Cryptography”:
+* Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”:
 “Asymmetric Crypto Primitives” (5.7 in online version). 
  
 ###2/4: Software Security I
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
 * Assignment 1 is due on Friday, 2/6
 
-###2/9: Software Securty II & Physical Security
-* Reading: Anderson, Physical Tamper Resistance
+###2/9: Software Security II & Physical Security I
+* Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
+* Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
+              SafeNet Inc.: A response by SafeNet Inc.
 
-###2/11: Physical Security III
-* Reading: Kocher, Timing attack on RSA & DL systems
+###2/11: Physical Security II
 * Reading: Lawson, Preventing Cache Timing Attacks
 
-###2/16: Side Channel Attacks
+###2/16: Side Channel Attacks I
+* Reading: Kocher, Timing attack on RSA & DL systems
 * Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
 
-###2/18: Review & Physical Security II
-Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
-              SafeNet Inc.: A response by SafeNet Inc.
+###2/18: Side Channel Attacks II
+
+
 3/3     RFID Presentation [Slides]
 
 3/8      Protocols I [Slides]
