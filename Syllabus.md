@@ -16,25 +16,28 @@ _Syllabus is subject to radical & arbitrary change. Reading assignments are due 
 
 ###2/9: Software Security II & Physical Security I
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
-* Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
-              SafeNet Inc.: A response by SafeNet Inc.
 
 ###2/11: Physical Security II
-* Reading: Lawson, Preventing Cache Timing Attacks
+* Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
+* Reading: SafeNet Inc.: A response by SafeNet Inc.
 
 ###2/16: Side Channel Attacks I
 * Reading: Kocher, Timing attack on RSA & DL systems
 * Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
 
 ###2/18: Side Channel Attacks II
+* Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
+Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
+###2/23: Random Number Generation
 
-3/3     RFID Presentation [Slides]
+###2/25: Protocols I
 
-3/8      Protocols I [Slides]
-3/10    Protocols II [Slides]
-Reading:  Wagner, Schneier: Analysis of the SSL 3.0 Protocol
-                DTLA: DTCP Additional Localization Protocol (optional)
+###3/2: Protocols II
+* Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
+* [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
+
+###3/5: RFID Presentation
 
 3/15     Reverse Engineering Software I [Slides]
 Burrows, Abadi and Needham: A Logic of Authentication
