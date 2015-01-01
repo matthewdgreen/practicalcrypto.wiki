@@ -7,4 +7,3 @@ Instructor: Matthew Green
 * [[Syllabus]]
 * [[Assignments]]
 * [[Reading List]]
-* Student Project Ideas
