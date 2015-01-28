@@ -4,7 +4,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 ###1/28: Crypto I (Symmetric crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
-* Assignment 1 is out
+* [Assignment 1 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/hw1.pdf)
 
 ###2/2: Crypto II (Symmetric crypto cont’d, Public-key crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”:
