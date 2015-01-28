@@ -1,10 +1,10 @@
 _Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of each class._
 
 ###1/26: Introduction   
-* Assignment 1 is out
 
 ###1/28: Crypto I (Symmetric crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
+* Assignment 1 is out
 
 ###2/2: Crypto II (Symmetric crypto cont’d, Public-key crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”:
@@ -12,7 +12,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
  
 ###2/4: Software Security I
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
-* Assignment 1 is due on Friday, 2/6
+* Assignment 1 is due on Monday, 2/9
 
 ###2/9: Software Security II & Physical Security I
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
