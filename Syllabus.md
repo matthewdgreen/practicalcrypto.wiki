@@ -13,7 +13,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ###9/19: Software Security I
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
 * Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
-* Assignment 1 is due on Weds, 9/21
+* Assignment 1 is due on Mon, 9/19
 
 ###9/21: TBD
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
@@ -21,6 +21,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ###9/26: Physical Security I
 * Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
 * Reading: SafeNet Inc.: A response by SafeNet Inc.
+* Assignment 2 is out
 
 ###9/28: Physical Security II / Side Channel Attacks I
 * Reading: Kocher, Timing attack on RSA & DL systems
@@ -41,11 +42,13 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
 ###10/17: Bitcoin
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
+* Assignment 2 is due
 
 ###10/19: Midterm Exam (tentative)
 
 ###10/24: Attacking Apple iMessage
 Garman et al. [Dancing on the Lip of the Volcano}(https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garman.pdf)
+* Assignment 3 is out
 
 ###10/26: Reverse Engineering Software I
 * Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
@@ -61,6 +64,7 @@ Garman et al. [Dancing on the Lip of the Volcano}(https://www.usenix.org/system/
 
 ###11/9: Provable Security II
 * Reading: [Kohno: Breaking and Repairing SSH](http://homes.cs.washington.edu/~yoshi/papers/SSH/)
+* Assignment 3 is due
 
 ###11/14: Provable Security III
 
