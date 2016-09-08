@@ -16,7 +16,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ###9/19: Software Security I
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
 * Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
-* Assignment 1 is due on Mon, 9/19
+* Assignment 1 is due by 11:59pm today, Monday 9/19
 
 ###9/21: TBD
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
