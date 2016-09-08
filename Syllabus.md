@@ -1,14 +1,16 @@
 _Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
 
 ###9/7: Introduction   
-
+* [Slides](
 ###9/12: Crypto I (Symmetric crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
+* Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)". 
 * Assignment 1 given out
 
 ###9/14: Crypto II (Symmetric crypto cont’d, Public-key crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”:
-“Asymmetric Crypto Primitives” (5.7 in online version). 
+“Asymmetric Crypto Primitives” (5.7 in online version).
+* Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
 ###9/19: Software Security I
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
