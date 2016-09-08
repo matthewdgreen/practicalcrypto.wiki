@@ -32,7 +32,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
 ###10/5: Random Number Generation
-* Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident]
+* Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
 ###10/10: Protocols I
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
@@ -47,7 +47,7 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ###10/19: Midterm Exam (tentative)
 
 ###10/24: Attacking Apple iMessage
-Garman et al. [Dancing on the Lip of the Volcano}(https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garman.pdf)
+Garman et al. [Dancing on the Lip of the Volcano](https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garman.pdf)
 * Assignment 3 is out
 
 ###10/26: Reverse Engineering Software I
