@@ -4,7 +4,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 ###9/12: Crypto I (Symmetric crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
-* [Assignment 1 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/hw1.pdf)
+* Assignment 1 given out
 
 ###9/14: Crypto II (Symmetric crypto cont’d, Public-key crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”:
@@ -21,7 +21,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ###9/26: Physical Security I
 * Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
 * Reading: SafeNet Inc.: A response by SafeNet Inc.
-* Assignment 2 is out
+* Assignment 2 given out
 
 ###9/28: Physical Security II / Side Channel Attacks I
 * Reading: Kocher, Timing attack on RSA & DL systems
