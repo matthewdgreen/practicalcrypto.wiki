@@ -13,71 +13,71 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 “Asymmetric Crypto Primitives” (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
-###9/19: Software Security I
-* Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
-* Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
-* Assignment 1 is due by 11:59pm today, Monday 9/19
+
 
 ###9/21: TBD
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
-###9/26: Physical Security I
+###9/26: Software Security I
+* Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
+* Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
+* Assignment 1 is due by 11:59pm today, Monday 9/19
+
+###9/28: Physical Security I
 * Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
 * Reading: SafeNet Inc.: A response by SafeNet Inc.
 * Assignment 2 given out
 
-###9/28: Physical Security II / Side Channel Attacks I
+###10/3:  Physical Security II / Side Channel Attacks I
 * Reading: Kocher, Timing attack on RSA & DL systems
 * Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
 
-###10/3: Side Channel Attacks II
+###10/5: Side Channel Attacks II
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
-###10/5: Random Number Generation
+###10/10: Random Number Generation
 * Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
-###10/10: Protocols I
+###10/12: Protocols I
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
-###10/12: Protocols II
+###10/17: Protocols II
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
 
-###10/17: Bitcoin
+###10/19: Bitcoin
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
 * Assignment 2 is due
 
-###10/19: Midterm Exam (tentative)
+###10/24: Midterm Exam (tentative)
 
-###10/24: Attacking Apple iMessage
+###10/26: Attacking Apple iMessage
 Garman et al. [Dancing on the Lip of the Volcano](https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garman.pdf)
 * Assignment 3 is out
 
-###10/26: Reverse Engineering Software I
+###10/31: Reverse Engineering Software I
 * Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
 
-###10/31: Digital Rights Management I
+###11/2: Digital Rights Management I
 * [Lawson: Designing and Attacking DRM](http://www.slideshare.net/rootlabs/designing-and-attacking-drm-rsa-2008)
 
-###11/2: Digital Rights Management II
+###11/7: Digital Rights Management II
 * [Steil: 17 Mistakes Microsoft Made in the XBox Security](http://events.ccc.de/congress/2005/fahrplan/attachments/591-paper_xbox.pdf)
 
-###11/7: Provable Security I
+###11/9:  Provable Security I
 * Reading: [Bellare, Practice-Oriented Provable Security](http://cseweb.ucsd.edu/~mihir/papers/pops.pdf)
 
-###11/9: Provable Security II
+###11/14: Provable Security II
 * Reading: [Kohno: Breaking and Repairing SSH](http://homes.cs.washington.edu/~yoshi/papers/SSH/)
 * Assignment 3 is due
 
-###11/14: Provable Security III
-
-###11/16: Mobile telephony Security
-* Reading: Anderson, [Chapter on Telecom Security](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c20.pdf)
+###11/16: Provable Security III
 
 ###11/21: NO CLASS - THANKSGIVING BREAK
 ###11/23: NO CLASS - THANKSGIVING BREAK
 
-###11/28: TBD
+###11/28: Mobile telephony Security
+* Reading: Anderson, [Chapter on Telecom Security](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c20.pdf)
 
 ###11/30: Quantum Cryptography
 Bernstein: [An Introduction to post-Quantum Cryptography](http://www.e-reading.link/bookreader.php/135832/Post_Quantum_Cryptography.pdf)
