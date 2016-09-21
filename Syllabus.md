@@ -15,7 +15,8 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
  
 ###9/19: Crypto III (Public-key crypto)
 
-###9/21: TBD
+###9/21: Side Channels I
+* Reading: Kocher, Timing attack on RSA & DL systems
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
 ###9/26: Software Security I
@@ -29,7 +30,6 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Assignment 2 given out
 
 ###10/3:  Physical Security II / Side Channel Attacks I
-* Reading: Kocher, Timing attack on RSA & DL systems
 * Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
 
 ###10/5: Side Channel Attacks II
