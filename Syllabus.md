@@ -19,20 +19,18 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Reading: Kocher, Timing attack on RSA & DL systems
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
-###9/26: Software Security I
+###9/26: iMessage and messaging protocols
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
 * Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
 * Assignment 1 is due by 11:59pm today, Monday 9/19
 
-###9/28: Physical Security I
-* Reading: Bartolozzo et al.: Attacking and Fixing PKCS#11 Security Tokens
-* Reading: SafeNet Inc.: A response by SafeNet Inc.
+###9/28: NO CLASS
+
+###10/3:  Side Channel Attacks I
+* Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
 * Assignment 2 given out
 
-###10/3:  Physical Security II / Side Channel Attacks I
-* Reading: Pellegrini, Bertacco, Austin: Fault-Based Attack of RSA Authentication
-
-###10/5: Side Channel Attacks II
+###10/5: Side Channel Attacks II/Physical Security I
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
