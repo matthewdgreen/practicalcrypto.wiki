@@ -42,10 +42,10 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
 ###10/17: Protocols II
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
+* Assignment 2 is due
 
 ###10/19: Bitcoin
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
-* Assignment 2 is due
 
 ###10/24: Midterm Exam (tentative)
 
