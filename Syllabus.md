@@ -28,7 +28,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 ###10/3:  Side Channel Attacks I
 * Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
-* Assignment 2 given out
+* [Assignment 2 given out](https://github.com/matthewdgreen/practicalcrypto/blob/master/hw2.pdf)
 
 ###10/5: Side Channel Attacks II/Physical Security I
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
