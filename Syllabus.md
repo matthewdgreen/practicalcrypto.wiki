@@ -40,9 +40,10 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ###10/12: Protocols I
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
+(10/14: Assignment 2 is due)
+
 ###10/17: Protocols II
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
-* Assignment 2 is due
 
 ###10/19: Bitcoin
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
