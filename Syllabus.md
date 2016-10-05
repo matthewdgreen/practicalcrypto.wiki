@@ -16,7 +16,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ###9/19: Crypto III (Public-key crypto)
 
 ###9/21: Side Channels I
-* Reading: Kocher, Timing attack on RSA & DL systems
+* Reading: [Kocher, Timing attack on RSA & DL systems](http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
 ###9/26: iMessage and messaging protocols
@@ -33,6 +33,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ###10/5: Side Channel Attacks II/Physical Security I
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
+* Reading (optional): Remote Timing Attacks are Practical](https://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
 
 ###10/10: Random Number Generation
 * Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
