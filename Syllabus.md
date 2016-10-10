@@ -49,11 +49,11 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ###10/19: Bitcoin
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
 
-###10/24: Midterm Exam (tentative)
+###10/24: Software security
 
-###10/26: Attacking Apple iMessage
-Garman et al. [Dancing on the Lip of the Volcano](https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garman.pdf)
-* Assignment 3 is out
+###10/26: Midterm Exam
+
+
 
 ###10/31: Reverse Engineering Software I
 * Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
