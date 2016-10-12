@@ -35,13 +35,13 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
 * Reading (optional): Remote Timing Attacks are Practical](https://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
 
-###10/10: Random Number Generation
+###10/10: Diffie-Hellman and attacks, Protocols intro
 * Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
 ###10/12: Protocols I
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
-(10/14: Assignment 2 is due)
+(10/16: Assignment 2 is due, note -- this is an extension from the original 10/14 date)
 
 ###10/17: Protocols II
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
