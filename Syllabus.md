@@ -3,29 +3,38 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 ### 9/6: Introduction   
 * Assignment 1 handed out (via Blackboard)
 
-### 9/11: Crypto I (Symmetric crypto)
+### 9/11: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)". 
 
-### 9/13: Crypto II (Symmetric crypto cont’d)
+### 9/13: Intro to Cryptographic Primitives II (Symmetric key crypto cont’d)
 * Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”:
 “Asymmetric Crypto Primitives” (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
-### 9/18: Crypto III (Public-key crypto)
+### 9/18: Intro to Cryptographic Primitives III (Public-key crypto)
 * Assignment 1 is due tomorrow (Tuesday 9/19, 11:59pm)!
 
-### 9/20: Side Channels I
+### 9/20: Intro to Cryptographic Primitives IV (Public-key crypto)
 * Assignment 2 handed out (via Blackboard)
+* Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
+
+### 9/25: Protocols I
+* [Imperfect Forward Secrecy https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf]
+
+### 9/27: Protocols II
+
+### 10/2: Protocols III
+
+### 10/4: Side Channel Attacks I
 * Reading: [Kocher, Timing attack on RSA & DL systems](http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
-### 9/26: iMessage and messaging protocols
+### 9/27: iMessage and messaging protocols
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
 * Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
 * Assignment 1 is due by 11:59pm today, Monday 9/19
 
-### 9/28: NO CLASS
 
 ### 10/3:  Side Channel Attacks I
 * Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
