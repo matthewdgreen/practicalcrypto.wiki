@@ -19,16 +19,22 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Assignment 2 handed out (via Blackboard)
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
-### 9/25: Protocols I
+### 9/25: Protocols I: SSL/TLS
 * [Imperfect Forward Secrecy https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf]
 
-### 9/27: Protocols II
+### 9/27: Protocols II: TLS, IKE and IPSec
+* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication https://otr.cypherpunks.ca/otr-wpes.pdf]
 
-### 10/2: Protocols III
+### 10/2: Protocols III: Messaging Protocols
+* Assignment 2 is due tomorrow (Tuesday 10/3, 11:59pm!)
 
 ### 10/4: Side Channel Attacks I
+* Assignment 3 handed out (via Blackboard)
 * Reading: [Kocher, Timing attack on RSA & DL systems](http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
+
+### 10/9:  Side Channel Attacks II
+* Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
 
 ### 9/27: iMessage and messaging protocols
 * Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
