@@ -2,9 +2,9 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 ### 9/6: Introduction   
 * Assignment 1 handed out (via Blackboard)
+* Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
 
 ### 9/11: Intro to Cryptographic Primitives I (Symmetric key crypto)
-* Reading: Anderson (Security Engineering), Chapter entitled “[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf)”: Sections on “Symmetric Crypto Primitives” (5.4 in online version)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)". 
 
 ### 9/13: Intro to Cryptographic Primitives II (Symmetric key crypto cont’d)
