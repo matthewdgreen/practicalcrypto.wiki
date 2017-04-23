@@ -13,6 +13,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
 ### 9/18: Crypto III (Public-key crypto)
+* Assignment 1 is due on Tuesday 9/19!
 
 ### 9/20: Side Channels I
 * Reading: [Kocher, Timing attack on RSA & DL systems](http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
