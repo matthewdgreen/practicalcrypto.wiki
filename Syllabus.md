@@ -6,8 +6,8 @@
 # Grading
 
 * Exams (Midterm & Final): 40%
-* Assignments: 35%
-* Project: 20%
+* Assignments: 40%
+* Project: 15%
 * Class participation: 5%
 
 # Assignments 
