@@ -3,6 +3,13 @@
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
+# Grading
+
+* Exams (Midterm & Final): 40%
+* Assignments: 35%
+* Project: 20%
+* Class participation: 5%
+
 # Assignments 
 
 To be distributed via Blackboard.
