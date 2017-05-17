@@ -1,9 +1,9 @@
 _Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
 
 # Textbooks: 
-Ross Anderson: **Security Engineering**. [PDFs Available online](http://www.cl.cam.ac.uk/~rja14/book.html)
-Jonathan Katz, Yehuda Lindell: **Modern Cryptography**. [CRC Press](https://www.crcpress.com/Introduction-to-Modern-Cryptography-Principles-and-Protocols/Katz-Lindell/p/book/9781584885511)
-_Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: Handbook of Applied Cryptography. [PDFs available online](http://cacr.uwaterloo.ca/hac/)
+* Jonathan Katz, Yehuda Lindell: **Modern Cryptography**. [CRC Press](https://www.crcpress.com/Introduction-to-Modern-Cryptography-Principles-and-Protocols/Katz-Lindell/p/book/9781584885511)
+* Ross Anderson: **Security Engineering**. [PDFs Available online](http://www.cl.cam.ac.uk/~rja14/book.html)
+* _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: Handbook of Applied Cryptography. [PDFs available online](http://cacr.uwaterloo.ca/hac/)
 
 # Course Schedule
 
