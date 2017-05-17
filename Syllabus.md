@@ -1,5 +1,3 @@
-_Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
-
 # Textbooks: 
 * Jonathan Katz, Yehuda Lindell: [**Modern Cryptography**](https://www.crcpress.com/Introduction-to-Modern-Cryptography-Principles-and-Protocols/Katz-Lindell/p/book/9781584885511)
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
@@ -10,6 +8,8 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 To be distributed via Blackboard.
 
 # Course Schedule and Assigned Readings 
+
+_Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
 
 ### 8/31: Introduction   
 * **Note: Special Thursday class!**
