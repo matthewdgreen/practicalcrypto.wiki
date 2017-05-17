@@ -12,7 +12,7 @@
 
 # Assignments 
 
-To be distributed via Blackboard.
+To be distributed through the [Github repository](https://github.com/matthewdgreen/practicalcrypto) and via Blackboard.
 
 # Course Schedule and Assigned Readings 
 
