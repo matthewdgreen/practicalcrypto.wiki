@@ -5,7 +5,11 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
-# Course Schedule
+# Assignments 
+
+To be distributed via Blackboard.
+
+# Course Schedule and Assigned Readings 
 
 ### 8/31: Introduction   
 * **Note: Special Thursday class!**
