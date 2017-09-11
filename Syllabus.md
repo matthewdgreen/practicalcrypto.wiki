@@ -32,10 +32,10 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
 ### 9/13: Intro to Cryptographic Primitives III (Public-key crypto)
-* Assignment 1 is due tomorrow (Tuesday 9/19, 11:59pm)!
+* Assignment 1 is due today (Tuesday 9/13, 11:59pm)!
+* Assignment 2 handed out on Thursday 9/14 (via Blackboard)
 
 ### 9/18: Intro to Cryptographic Primitives IV (Public-key crypto)
-* Assignment 2 handed out (via Blackboard)
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
 ### 9/20: Protocols I: SSL/TLS
@@ -45,7 +45,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication https://otr.cypherpunks.ca/otr-wpes.pdf]
 
 ### 9/27: Protocols III: Messaging Protocols
-* Assignment 2 is due tomorrow (Tuesday 10/3, 11:59pm!)
+* Assignment 2 is due Friday (9/29, 11:59pm!)
 
 ### 10/2: Side Channel Attacks I
 * Assignment 3 handed out (via Blackboard)
