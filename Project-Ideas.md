@@ -19,3 +19,4 @@ Here are some project ideas:
 * **Anonymous credential system.** Develop a simple anonymous credential protocol for something like Wikipedia.
 * **Develop a tool to identify statistics from the Certificate Transparency Logs.** What's going on in these logs? What can we learn?
 * **Charm implementation.** Charm is an experimental toolkit produced by JHU to implement cryptographic algorithms. Install and use it to implement and measure some new cryptographic protocol, such as one of the ring signature protocols being proposed for use in cryptocurrencies.
+* **EMV protocols.** Modern credit cards use EMV (smart cards) to perform transactions. Figure out how these protocols work, and why they are so slow. Then write a really detailed analysis of this and how to make it faster.
