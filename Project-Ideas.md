@@ -5,6 +5,7 @@ Here are some project ideas:
 * **Can ransomware be made better?** Current ransomware payments don't always guarantee that you'll get the key to decrypt your files. Can you design a conditional payment mechanism for Bitcoin or Ethereum that guarantees you will get the key -- or the payment does not go through? Note: this is ex
 * **Zero knowledge proofs.** Learn about the ZKBoo library and implement a zero knowledge proof for an interesting and/or novel program or circuit.
 * **Post-quantum cryptography**. Implement a PQ signature library, using hash-based signatures or a related construction. 
+* **Monitoring TLS**. There are some people who want to passively monitor the TLS protocol. (https://tools.ietf.org/html/draft-rhrd-tls-tls13-visibility-00) Review these protocols. Find alternatives. What else can be done in this space?
 * **Fuzzy vaults.** Read Juels' paper about Fuzzy Vaults (http://www.arijuels.com/wp-content/uploads/2013/09/JS02.pdf). Design and implement a fuzzy vault based on a specific set of inputs or biometrics.
 * **Implement CAPTCHA encryption.** See this blog post on using CAPTCHAs to strengthen encryption (https://blog.cryptographyengineering.com/category/captchas/). Provide an implementation of this idea using CAPTCHAs or some other human-specific puzzle. 
 * **Review Telegram crypto.** Take a deep dive into the Telegram encryption protocols, starting with online documentation and looking at open code. Write a protocol analysis.
