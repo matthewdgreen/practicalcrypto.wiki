@@ -12,7 +12,7 @@ Here are some project ideas:
 * **Implement a cryptographic functionality (e.g., a tiny Hardware Security Module) in Intel's SGX.** Note: this one can be more challenging than you think. You may need to use a simulator.
 * **Linux RNG seeding.** Analyze protocols for seeding RNGs, including Pollinate. Find out how secure these are, and if you can improve them.
 * **Perform a detailed analysis or implementation of the Noise protocol.** This protocol is used by WhatsApp.
-* Something with Minilock?
+* **Enhance Minilock.** Minilock is a small, Javascript-based encryption system for browsers. Design an extension for this software that enables corporate use. Or something even cooler.
 * **Ransomware payment analysis toolkit and website.** There have been a number of major ransomware attacks. See if you can develop a useful set of analytic tools to see who is paying these ransoms, and how many. This could be a real resource if it has an associated live information website.
 * **Look at the CryptDB project, and other projects like Encrypted BigQuery from Google.** Either implement something useful with this system and get measurements, or see if you can produce some of the recent research results that extract data from these systems.
 * **Develop a fuzzer for GnuPG.** Or some other crypto library.
