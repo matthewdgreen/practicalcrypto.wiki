@@ -6,4 +6,5 @@ Instructor: Matthew Green
 
 * [[Fall 2017 Syllabus]]
 * [[Assignments (Fall 2017)]]
+* [[Project Ideas]]
 * [[Reading List]]
