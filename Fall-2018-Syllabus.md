@@ -6,10 +6,23 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
+# Grading criteria
+
+* Written homework assignments (15% of grade, see grading notes below)
+* Programming assignments (35% of grade)
+* Two in-class midterm exams (40% of grade, combined)
+* Class participation (10% of grade)
+
+Written assignments will be graded probabilistically. This means that not all homework questions will be graded, but specific (student, problem number) pairs will be selected using a cryptographically-secure pseudorandom number generator. Your overall homework grade will be based on the grades for these questions, and *only* these questions.
+
+There is no scheduled final exam for this course. Examinations will include two *in class* midterm exams. However: at the instructor's sole discretion one of the in-class midterm exams may be substituted for a final exam (during the scheduled exam period). This will be announced during the second half of the semester. Thus, students are expected to maintain availability to take the final exam during the scheduled finals period, unless the instructor excuses them.
+
+Except where explicitly noted, all assignments are to be completed *individually* by students. You are bound by the CS [academic integrity code](https://www.cs.jhu.edu/academic-integrity-code/).
+ 
 # Course Schedule
 
 ### 8/30: Introduction  
-** SPECIAL THURSDAY CLASS TIME ** 
+* **NOTE THE SPECIAL THURSDAY CLASS TIME**
 * Assignment 1 handed out (via Blackboard)
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
 
