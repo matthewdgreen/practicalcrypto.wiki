@@ -1,10 +1,13 @@
 _Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
 
-# Textbooks: 
+# Textbooks and Resources: 
 
 * Jonathan Katz, Yehuda Lindell: [**Modern Cryptography**](https://www.crcpress.com/Introduction-to-Modern-Cryptography-Principles-and-Protocols/Katz-Lindell/p/book/9781584885511)
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/) (PDFs available online)
+
+* Class Piazza: https://piazza.com/class/jjztfe90qacw3
+* Turn in assignments via Blackboard
 
 # Grading criteria
 
