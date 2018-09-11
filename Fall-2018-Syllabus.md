@@ -40,7 +40,7 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 ### 9/12: Intro to Cryptographic Primitives III (Public-key crypto)
 * Assignment 1 is due on 9/16, 11:59pm!
 * Reading: [KRACK](https://papers.mathyvanhoef.com/ccs2017.pdf)
-* Reading: [Lucky13](Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
+* Reading: [Lucky13][http://www.isg.rhul.ac.uk/tls/TLStiming.pdf]
 
 ### 9/17: Intro to Cryptographic Primitives IV (Public-key crypto)
 * Assignment 2 handed out (via Blackboard)
