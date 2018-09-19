@@ -50,10 +50,10 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Assignment 2 handed out on 9/20 (via Blackboard)
 
 ### 9/24: Protocols I: TLS, IKE and IPSec
-* Reading: [Mining your Ps and Qs https://factorable.net/weakkeys12.extended.pdf]
-* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication https://otr.cypherpunks.ca/otr-wpes.pdf]
+* Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
 
 ### 9/26: Protocols II: TLS contd, Messaging Protocols
+* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication https://otr.cypherpunks.ca/otr-wpes.pdf]
 
 ### 10/1: Side Channel Attacks I
 * Assignment 3 handed out (via Blackboard)
