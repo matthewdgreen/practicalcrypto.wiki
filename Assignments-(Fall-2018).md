@@ -1,0 +1,1 @@
+See the [Assignments](https://github.com/matthewdgreen/practicalcrypto/tree/master/Assignments) directory of this repository. Assignments should be turned in on Blackboard.
