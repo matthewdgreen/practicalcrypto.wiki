@@ -37,23 +37,23 @@ Except where explicitly noted, all assignments are to be completed *individually
 Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
-### 9/12: Intro to Cryptographic Primitives III (Public-key crypto)
+### 9/12: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Assignment 1 is due on 9/16, 11:59pm!
 * Reading: [KRACK](https://papers.mathyvanhoef.com/ccs2017.pdf)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 
 ### 9/17: Intro to Cryptographic Primitives IV (Public-key crypto)
-* Assignment 2 handed out (via Blackboard)
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
 
-### 9/19: Protocols I: SSL/TLS
-* [Imperfect Forward Secrecy https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf]
+### 9/19: Crypto Primitives V (Public-key crypto cont'd)
+* Reading: [Imperfect Forward Secrecy https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf]
+* Assignment 2 handed out on 9/20 (via Blackboard)
 
-### 9/24: Protocols II: TLS, IKE and IPSec
+### 9/24: Protocols I: TLS, IKE and IPSec
+* Reading: [Mining your Ps and Qs https://factorable.net/weakkeys12.extended.pdf]
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication https://otr.cypherpunks.ca/otr-wpes.pdf]
 
-### 9/26: Protocols III: Messaging Protocols
-* Assignment 2 is due somewhere around here
+### 9/26: Protocols II: TLS contd, Messaging Protocols
 
 ### 10/1: Side Channel Attacks I
 * Assignment 3 handed out (via Blackboard)
