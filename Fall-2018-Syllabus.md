@@ -46,7 +46,7 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
 
 ### 9/19: Crypto Primitives V (Public-key crypto cont'd)
-* Reading: [Imperfect Forward Secrecy https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf]
+* Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
 * Assignment 2 handed out on 9/20 (via Blackboard)
 
 ### 9/24: Protocols I: TLS, IKE and IPSec
