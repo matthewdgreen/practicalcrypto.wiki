@@ -57,6 +57,7 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 * [Assignment 2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw2.pdf) out 
 
 ### 10/1: Protocols II: TLS, Signal
+* [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
 
 ### 10/3: Physical Security 
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
