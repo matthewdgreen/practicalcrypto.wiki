@@ -49,14 +49,14 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
 * Assignment 2 handed out on 9/20 (via Blackboard)
 
-### 9/24: Protocols I: TLS, IKE and IPSec
+### 9/24: Crypto Primitives VI
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
 
-### 9/26: Protocols II: TLS contd, Messaging Protocols
-* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication https://otr.cypherpunks.ca/otr-wpes.pdf]
+### 9/26: Protocols I: TLS
+* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
+* [Assignment 2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw2.pdf) out 
 
 ### 10/1: Side Channel Attacks I
-* Assignment 3 handed out (via Blackboard)
 * Reading: [Kocher, Timing attack on RSA & DL systems](http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
