@@ -56,17 +56,15 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 * [Assignment 2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw2.pdf) out 
 
-### 10/1: Side Channel Attacks I
-* Reading: [Kocher, Timing attack on RSA & DL systems](http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
+### 10/1: Protocols II: TLS, Signal
+
+### 10/3: Physical Security 
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
-### 10/3:  Side Channel Attacks II
-* Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
-
-### 10/8: iMessage and messaging protocols
-* Reading: [Gutmann, Lessons Learned in Implementing and Deploying Crypto Software](https://www.cs.auckland.ac.nz/~pgut001/pubs/usenix02.pdf)
-* Reading: [Adam Langley, GotoFail](https://www.imperialviolet.org/2014/02/22/applebug.html)
-* Assignment 1 is due by 11:59pm today, Monday 9/19
+### 10/8:  Side Channel Attacks I
+* Reading: [Kocher, Timing attack on RSA & DL systems](http://web.cse.msstate.edu/~ramkumar/TimingAttacks.pdf)
+* Reading: [Bernstein, Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
+* Optional (http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
 
 ### 10/10:  Side Channel Attacks I
 * Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
@@ -82,10 +80,10 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ### 10/22: Diffie-Hellman and attacks, Protocols intro
 * Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
-### 10/24: Protocols I
+### 10/24: TBD
 * Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
 
-### 10/29: Protocols II
+### 10/29: TBD
 * [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
 
 ### 10/31: Bitcoin
