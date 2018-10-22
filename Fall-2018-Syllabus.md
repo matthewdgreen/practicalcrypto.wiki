@@ -78,14 +78,17 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 
 ### 10/17: MIDTERM EXAM (IN CLASS)
 
-### 10/22: Diffie-Hellman and attacks, Protocols intro
-* Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
+### 10/22: Side channels II:
+* Reading: [Spectre Paper](https://spectreattack.com/spectre.pdf)
+* Optional: [Foreshadow](https://foreshadowattack.eu/foreshadow.pdf)
 
-### 10/24: TBD
-* Reading: Schneier, Wagner: [Analysis of the SSL 3.0 Protocol](https://www.schneier.com/paper-ssl-revised.pdf)
+### 10/24: Provable Security I
+* [Rogaway: Provable Security](http://web.cs.ucdavis.edu/~rogaway/papers/cc.pdf)
+* [On the Provable Security of TLS, Part 1](https://blog.cryptographyengineering.com/2012/09/06/on-provable-security-of-tls-part-1/)
 
-### 10/29: TBD
-* [ZRTP Protocol](https://tools.ietf.org/html/rfc6189)
+### 10/29: Provable Security II
+* [Koblitz, Menezes: Another Look at Provable Security](https://eprint.iacr.org/2004/152.pdf)
+* Optional Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
 ### 10/31: Bitcoin
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
