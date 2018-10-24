@@ -85,6 +85,7 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ### 10/24: Provable Security I
 * [Rogaway: Provable Security](http://web.cs.ucdavis.edu/~rogaway/papers/cc.pdf)
 * [On the Provable Security of TLS, Part 1](https://blog.cryptographyengineering.com/2012/09/06/on-provable-security-of-tls-part-1/)
+* [Assignment 3 (Part 1) handed out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw3_part1.pdf) 
 
 ### 10/29: Provable Security II
 * [Koblitz, Menezes: Another Look at Provable Security](https://eprint.iacr.org/2004/152.pdf)
