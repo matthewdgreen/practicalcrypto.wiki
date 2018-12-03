@@ -91,30 +91,29 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 * [Koblitz, Menezes: Another Look at Provable Security](https://eprint.iacr.org/2004/152.pdf)
 * Optional Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
-### 10/31: Bitcoin
+### 10/31: Provable Security (contd)
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
 * [Ethereum Yellow Paper](http://gavwood.com/paper.pdf)
 
-### 11/5: Software security
+### 11/5: Provable Security (contd)
 
-### 11/7: Reverse Engineering Software I
+### 11/7: Bitcoin 
 * Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
 
-### 11/12: Digital Rights Management I
+### 11/12:
 * [Lawson: Designing and Attacking DRM](http://www.slideshare.net/rootlabs/designing-and-attacking-drm-rsa-2008)
 
-### 11/14: TBD
+### 11/14:
 
 ### 11/19: THANKSGIVING BREAK
 ### 11/21: THANKSGIVING BREAK
 
-### 11/26: Provable Security I
+### 11/26: (No class)
 * Reading: [Bellare, Practice-Oriented Provable Security](http://cseweb.ucsd.edu/~mihir/papers/pops.pdf)
 
-### 11/28: Provable Security II
+### 11/28: DRM
 * Reading: [Kohno: Breaking and Repairing SSH](http://homes.cs.washington.edu/~yoshi/papers/SSH/)
-* Assignment 3 is probably due somewhere around here
 
-### 12/3: Post-quantum Security
+### 12/3: Zero Knowledge
 
-### 12/5: TBD
+### 12/5: Exam
