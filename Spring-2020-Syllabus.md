@@ -29,91 +29,91 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Assignment 1 handed out (via Blackboard)
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
 
-### 9/5: Intro to Cryptographic Primitives I (Symmetric key crypto)
+### 1/29: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)". 
 
-### 9/10: Intro to Cryptographic Primitives II (Symmetric key crypto contâd)
+### 2/3: Intro to Cryptographic Primitives II (Symmetric key crypto contâd)
 * Reading: Anderson (Security Engineering), Chapter entitled â[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
 Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
-### 9/12: Intro to Cryptographic Primitives III (Symmetric crypto)
+### 2/5: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Assignment 1 is due on 9/16, 11:59pm!
 * Reading: [KRACK](https://papers.mathyvanhoef.com/ccs2017.pdf)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 
-### 9/17: Intro to Cryptographic Primitives IV (Public-key crypto)
+### 2/10: Intro to Cryptographic Primitives IV (Public-key crypto)
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
 
-### 9/19: Crypto Primitives V (Public-key crypto cont'd)
+### 2/12: Crypto Primitives V (Public-key crypto cont'd)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
 * Assignment 2 handed out on 9/20 (via Blackboard)
 
-### 9/24: Crypto Primitives VI
+### 2/17: Crypto Primitives VI
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
 
-### 9/26: Protocols I: TLS
+### 2/19: Protocols I: TLS
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 * [Assignment 2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw2.pdf) out 
 
-### 10/1: Protocols II: TLS, Signal
+### 2/24: Protocols II: TLS, Signal
 * [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
 
-### 10/3: Physical Security 
+### 2/26: Physical Security 
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
 
-### 10/8:  Side Channel Attacks I
+### 3/2:  Side Channel Attacks I
 * Reading: [Kocher, Timing attack on RSA & DL systems](http://web.cse.msstate.edu/~ramkumar/TimingAttacks.pdf)
 * Reading: [Bernstein, Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
 * Optional (http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
 
-### 10/10:  Side Channel Attacks I
+### 3/4:  Side Channel Attacks I
 * Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
 * [Assignment 2 given out](https://github.com/matthewdgreen/practicalcrypto/blob/master/hw2.pdf)
 
-### 10/15: Side Channel Attacks II/Physical Security I
+### 3/9: Side Channel Attacks II/Physical Security I
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
 * Reading (optional): Remote Timing Attacks are Practical](https://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
 
-### 10/17: MIDTERM EXAM (IN CLASS)
+### 3/11: MIDTERM EXAM (IN CLASS)
 
-### 10/22: Side channels II:
+### 3/16: SPRING BREAK
+### 3/18: SPRING BREAK
+
+### 3/23: Side channels II:
 * Reading: [Spectre Paper](https://spectreattack.com/spectre.pdf)
 * Optional: [Foreshadow](https://foreshadowattack.eu/foreshadow.pdf)
 
-### 10/24: Provable Security I
+### 3/25: Provable Security I
 * [Rogaway: Provable Security](http://web.cs.ucdavis.edu/~rogaway/papers/cc.pdf)
 * [On the Provable Security of TLS, Part 1](https://blog.cryptographyengineering.com/2012/09/06/on-provable-security-of-tls-part-1/)
 * [Assignment 3 (Part 1) handed out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw3_part1.pdf) 
 
-### 10/29: Provable Security II
+### 3/30: Provable Security II
 * [Koblitz, Menezes: Another Look at Provable Security](https://eprint.iacr.org/2004/152.pdf)
 * Optional Reading: Checkoway et al. [A systematic analysis of the Juniper Dual EC incident](https://eprint.iacr.org/2016/376.pdf)
 
-### 10/31: Provable Security (contd)
+### 4/1: Provable Security (contd)
 * [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
 * [Ethereum Yellow Paper](http://gavwood.com/paper.pdf)
 
-### 11/5: Provable Security (contd)
+### 4/6: Provable Security (contd)
 
-### 11/7: Bitcoin 
+### 4/8: Bitcoin 
 * Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
 
-### 11/12:
+### 4/13:
 * [Lawson: Designing and Attacking DRM](http://www.slideshare.net/rootlabs/designing-and-attacking-drm-rsa-2008)
 
-### 11/14:
+### 4/15: TBD (to accommodate schedule overflow)
 
-### 11/19: THANKSGIVING BREAK
-### 11/21: THANKSGIVING BREAK
-
-### 11/26: (No class)
+### 4/20: (No class)
 * Reading: [Bellare, Practice-Oriented Provable Security](http://cseweb.ucsd.edu/~mihir/papers/pops.pdf)
 
-### 11/28: DRM
+### 4/22: DRM
 * Reading: [Kohno: Breaking and Repairing SSH](http://homes.cs.washington.edu/~yoshi/papers/SSH/)
 
-### 12/3: Zero Knowledge
+### 4/27: Zero Knowledge
 
-### 12/5: Exam
+### 4/29: TBD (to accommodate schedule overflow)
