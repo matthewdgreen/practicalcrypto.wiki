@@ -34,11 +34,11 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### 2/3: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled â[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
-Asymmetric Crypto Primitivesâ (5.7 in online version).
+Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
 ### 2/5: Intro to Cryptographic Primitives III (Symmetric crypto)
-* Assignment 1 is due on 9/16, 11:59pm!
+* Assignment 1 is due on Monday 2/10, 11:59pm!
 * Reading: [KRACK](https://papers.mathyvanhoef.com/ccs2017.pdf)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 
@@ -47,14 +47,13 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 
 ### 2/12: Crypto Primitives V (Public-key crypto cont'd)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
-* Assignment 2 handed out on 9/20 (via Blackboard)
 
 ### 2/17: Crypto Primitives VI
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
+* Assignment 2 is out
 
 ### 2/19: Protocols I: TLS
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
-* [Assignment 2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw2.pdf) out 
 
 ### 2/24: Protocols II: TLS, Signal
 * [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
@@ -66,10 +65,10 @@ Asymmetric Crypto Primitivesâ (5.7 in online version).
 * Reading: [Kocher, Timing attack on RSA & DL systems](http://web.cse.msstate.edu/~ramkumar/TimingAttacks.pdf)
 * Reading: [Bernstein, Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
 * Optional (http://courses.csail.mit.edu/6.857/2006/handouts/TimingAttacks.pdf)
+* Assignment 2 due today, 11:59pm
 
 ### 3/4:  Side Channel Attacks I
 * Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
-* [Assignment 2 given out](https://github.com/matthewdgreen/practicalcrypto/blob/master/hw2.pdf)
 
 ### 3/9: Side Channel Attacks II/Physical Security I
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
@@ -84,11 +83,11 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ### 3/23: Side channels II:
 * Reading: [Spectre Paper](https://spectreattack.com/spectre.pdf)
 * Optional: [Foreshadow](https://foreshadowattack.eu/foreshadow.pdf)
+* Assignment 3 handed out
 
 ### 3/25: Provable Security I
 * [Rogaway: Provable Security](http://web.cs.ucdavis.edu/~rogaway/papers/cc.pdf)
 * [On the Provable Security of TLS, Part 1](https://blog.cryptographyengineering.com/2012/09/06/on-provable-security-of-tls-part-1/)
-* [Assignment 3 (Part 1) handed out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/hw3_part1.pdf) 
 
 ### 3/30: Provable Security II
 * [Koblitz, Menezes: Another Look at Provable Security](https://eprint.iacr.org/2004/152.pdf)
@@ -99,6 +98,7 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 * [Ethereum Yellow Paper](http://gavwood.com/paper.pdf)
 
 ### 4/6: Provable Security (contd)
+* Assignment 3 due today, 11:59pm
 
 ### 4/8: Bitcoin 
 * Biondi, Desclaux: [Silver Needle in the Skype](https://www.blackhat.com/presentations/bh-europe-06/bh-eu-06-biondi/bh-eu-06-biondi-up.pdf) (2006, REing of Skype binary)
