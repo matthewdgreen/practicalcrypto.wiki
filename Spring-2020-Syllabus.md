@@ -11,8 +11,8 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 # Grading criteria
 
-* Written homework assignments (15% of grade, see grading notes below)
-* Programming assignments (35% of grade)
+* Written homework assignments (10% of grade, see grading notes below)
+* Programming assignments (40% of grade)
 * Two exams (40% of grade, combined)
 * Class participation (10% of grade)
 
