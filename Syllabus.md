@@ -1,1 +1,1 @@
-Please click here for the [Spring 2020 Syllabus].
+Please click here for the [Spring 2020 Syllabus](Spring 2020 Syllabus).
