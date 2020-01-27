@@ -31,6 +31,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### 1/29: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)". 
+* Programming assignment 1 handed out
 
 ### 2/3: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled â[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
@@ -38,7 +39,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
  
 ### 2/5: Intro to Cryptographic Primitives III (Symmetric crypto)
-* Assignment 1 is due on Monday 2/10, 11:59pm!
+* Programming Assignment 1 is due on Weds 2/12, 11:59pm!
 * Reading: [KRACK](https://papers.mathyvanhoef.com/ccs2017.pdf)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 
