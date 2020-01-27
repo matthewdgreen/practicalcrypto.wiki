@@ -25,7 +25,6 @@ Except where explicitly noted, all assignments are to be completed *individually
 # Course Schedule
 
 ### 1/27: Introduction  
-* **NOTE THE SPECIAL THURSDAY CLASS TIME**
 * Weekly written assignment 1 [handed out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly1.pdf), due Monday 2/3 11:59pm
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
 
