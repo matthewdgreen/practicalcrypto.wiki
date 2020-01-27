@@ -1,1 +1,1 @@
-Please click here for the [Spring 2020 Syllabus](Spring 2020 Syllabus).
+Please click here for the [Spring 2020 Syllabus](https://github.com/matthewdgreen/practicalcrypto/wiki/Spring-2020-Syllabus)
