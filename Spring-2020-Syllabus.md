@@ -30,7 +30,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### 1/29: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)". 
-* Programming assignment 1 handed out
+* Programming assignment 1 [is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
 
 ### 2/3: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled â[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
