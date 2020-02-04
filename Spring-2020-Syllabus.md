@@ -40,7 +40,6 @@ Asymmetric Crypto Primitives (5.7 in online version).
  
 ### 2/5: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Programming Assignment 1 is due on Weds 2/12, 11:59pm!
-* Reading: [KRACK](https://papers.mathyvanhoef.com/ccs2017.pdf)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 
 ### 2/10: Intro to Cryptographic Primitives IV (Public-key crypto)
