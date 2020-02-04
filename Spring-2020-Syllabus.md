@@ -33,9 +33,10 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Programming assignment 1 [is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
 
 ### 2/3: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
-* Reading: Anderson (Security Engineering), Chapter entitled â[Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
+* Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
 Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)". 
+* [Weekly Assignment #2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly2.pdf) is out, due in one week
  
 ### 2/5: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Programming Assignment 1 is due on Weds 2/12, 11:59pm!
