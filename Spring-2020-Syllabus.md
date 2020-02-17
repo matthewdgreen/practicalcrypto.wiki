@@ -50,7 +50,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 2/17: Crypto Primitives VI
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
-* Assignment 2 is out
+* [Weekly Assignment #3 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
 
 ### 2/19: Protocols I: TLS
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
