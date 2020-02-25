@@ -57,6 +57,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 2/24: Protocols II: TLS, Signal
 * [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
+* [Assignment 2 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment2/hw2.pdf)
 
 ### 2/26: Physical Security 
 * Reading: [Anderson, Physical Tamper Resistance](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c16.pdf)
@@ -74,6 +75,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
 Hardware](https://hal.inria.fr/hal-00691958v2/document)
 * Reading (optional): Remote Timing Attacks are Practical](https://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
+* Assignment 2 due
 
 ### 3/11: MIDTERM EXAM (IN CLASS)
 
