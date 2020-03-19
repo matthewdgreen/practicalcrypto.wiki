@@ -71,13 +71,9 @@ Asymmetric Crypto Primitives (5.7 in online version).
 ### 3/4:  Side Channel Attacks I
 * Bernstein: [Cache timing attacks on AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf)
 
-### 3/9: Side Channel Attacks II/Physical Security I
-* Reading: Bardou _et al._, [Efficient Padding Oracle Attacks on Cryptographic
-Hardware](https://hal.inria.fr/hal-00691958v2/document)
-* Reading (optional): Remote Timing Attacks are Practical](https://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
-* Assignment 2 due
+### 3/9:  Backdoors Lecture ("Building trust in an  untrustworthy world")
 
-### 3/11: MIDTERM EXAM (IN CLASS)
+### 3/11: Class canceled 
 
 ### 3/16: SPRING BREAK
 ### 3/18: SPRING BREAK
@@ -85,7 +81,7 @@ Hardware](https://hal.inria.fr/hal-00691958v2/document)
 ### 3/23: Side channels II:
 * Reading: [Spectre Paper](https://spectreattack.com/spectre.pdf)
 * Optional: [Foreshadow](https://foreshadowattack.eu/foreshadow.pdf)
-* Assignment 3 handed out
+* Assignment 2 due
 
 ### 3/25: Provable Security I
 * [Rogaway: Provable Security](http://web.cs.ucdavis.edu/~rogaway/papers/cc.pdf)
