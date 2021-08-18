@@ -1,10 +1,10 @@
 # Practical Cryptographic Systems
 
 Johns Hopkins University (601.445 / 601.645)
-Spring 2020
+Fall 2021
 Instructor: Matthew Green  
 
-* [[Spring 2020 Syllabus]]
-* [[Assignments (Spring 2020)]]
+* [[Fall 2021 Syllabus]]
+* [[Assignments (Fall 2021)]]
 * [[Project Ideas]]
 * [[Reading List]]
