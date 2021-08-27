@@ -1,0 +1,102 @@
+_Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
+
+# Textbooks and Resources:
+
+* Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.5**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf) (PDFs available online)
+* Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
+* _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/) (PDFs available online)
+
+* Class Piazza: https://piazza.com/class/krxtqrzmixc5xq
+* Turn in assignments via Blackboard
+
+# Grading criteria
+
+* Written homework assignments (10% of grade, see grading notes below)
+* Programming assignments (40% of grade)
+* Midterm exams (20% of grade, combined)
+* Class project (20% of grade)
+* Class participation (10% of grade)
+
+Written assignments will be graded probabilistically. This means that not all homework questions will be graded, but specific (student, problem number) pairs will be selected using a cryptographically-secure pseudorandom number generator. Your overall homework grade will be based on the grades for these questions, and *only* these questions.
+
+There is no scheduled final exam for this course. Examinations will include two *in class* midterm exams. However: at the instructor's sole discretion one of the in-class midterm exams may be substituted for a final exam (during the scheduled exam period). This will be announced during the second half of the semester. Thus, students are expected to maintain availability to take the final exam during the scheduled finals period, unless the instructor excuses them.
+
+Except where explicitly noted, all assignments are to be completed *individually* by students. You are bound by the CS [academic integrity code](https://www.cs.jhu.edu/academic-integrity-code/).
+ 
+# Course Schedule
+
+### 8/30: Introduction  
+* Weekly written assignment 1 [handed out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly1.pdf), due Monday 2/3 11:59pm
+* Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
+
+### 9/1: Intro to Cryptographic Primitives I (Symmetric key crypto)
+* Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)".
+* Programming assignment 1 [is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
+
+### 9/8: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
+* Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
+Asymmetric Crypto Primitives (5.7 in online version).
+* Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
+* [Weekly Assignment #2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly2.pdf) is out, due in one week
+ 
+### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
+* Programming Assignment 1 is due on Weds 2/12, 11:59pm!
+* Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
+
+### 9/15: Intro to Public Key Crypto Mathematics 
+* Reading: TBD
+
+### 9/20: Intro to Cryptographic Primitives IV (Public-key crypto I)
+* Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
+
+### 9/22: Crypto Primitives V (Public-key crypto cont'd II)
+* Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
+
+### 9/27: Intro to Elliptic Curve Crypto
+* Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
+* [Weekly Assignment #3 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
+
+### 9/29: Protocols I: TLS
+* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
+
+### 10/4: Protocols II: Signal
+* [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
+* [Assignment 2 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment2/hw2.pdf)
+
+### 10/6: Protocols 3
+* Reading:
+
+### 10/11: Side Channels I
+
+### 10/13: Side Channels II
+
+### 10/18: Multi-Party Computation and Private Computation 
+
+### 10/20: MPC and Private Computation
+
+### 10/25: MPC and Private Computation II
+
+### 10/27: Tor and Anonymity 
+
+### 11/1: MIDTERM (in class)
+
+### 11/3: Zero knowledge proofs I
+
+### 11/8: Zero knowledge proofs II + Schnorr signatures
+* [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
+
+### 11/10: Cryptocurrency
+
+### 11/15: Post-quantum crypto I
+
+### 11/17: Post-quantum crypto II
+
+### 11/22: THANKSGIVING BREAK
+
+### 11/24: THANKSGIVING BREAK
+
+### 11/29: TBD
+
+### 12/1: Project presentations I
+
+### 12/6: Project presentations II
