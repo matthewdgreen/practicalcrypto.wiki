@@ -13,7 +13,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 * Written homework assignments (10% of grade, see grading notes below)
 * Programming assignments (40% of grade)
-* Midterm exams (20% of grade, combined)
+* Midterm and final exams (20% of grade, combined)
 * Class project (20% of grade)
 * Class participation (10% of grade)
 
