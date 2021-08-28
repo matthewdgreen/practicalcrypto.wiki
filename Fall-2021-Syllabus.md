@@ -31,16 +31,13 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### 9/1: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)".
-* Programming assignment 1 [is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
 
 ### 9/8: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
 Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
-* [Weekly Assignment #2](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly2.pdf) is out, due in one week
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
-* Programming Assignment 1 is due on Weds 2/12, 11:59pm!
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 
 ### 9/15: Intro to Public Key Crypto Mathematics 
@@ -54,14 +51,12 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 9/27: Intro to Elliptic Curve Crypto
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
-* [Weekly Assignment #3 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
 
 ### 9/29: Protocols I: TLS
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 
 ### 10/4: Protocols II: Signal
 * [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
-* [Assignment 2 is out](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment2/hw2.pdf)
 
 ### 10/6: Protocols 3
 * Reading:
