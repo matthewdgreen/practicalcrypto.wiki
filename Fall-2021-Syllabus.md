@@ -33,6 +33,8 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### 9/1: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * [Assignment 1 is released (Due Sept. 20)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)".
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-1.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/ByCFi2hUndMisrQUYQO60QuRbeE65103_PCrsHMwchRlGUHtQMy-qhW_NYszI5Gm.wsCfpvnsI9QH5hUw?startTime=1630511903000)
 
 ### 9/8: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
