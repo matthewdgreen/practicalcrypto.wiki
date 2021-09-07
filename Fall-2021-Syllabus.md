@@ -8,6 +8,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 * Class Piazza: https://piazza.com/class/krxtqrzmixc5xq
 * Turn in assignments via Gradescope
+* Go Cheat Sheet: https://github.com/alichator/golang-cheat-sheet
 
 # Communication
 
