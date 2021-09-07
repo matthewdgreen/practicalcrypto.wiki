@@ -7,7 +7,19 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
 * Class Piazza: https://piazza.com/class/krxtqrzmixc5xq
-* Turn in assignments via Blackboard
+* Turn in assignments via Gradescope
+
+# Communication
+
+Important course information will be sent through Piazza and the course page here will be updated to reflect that information. Piazza is the best method to contact instructor, however if you must email please start the subject line with [PracticalCrypto] to make it easier to find. We will try to respond to questions within 48 hours, though we hope to make this more prompt with the hiring of additional course support staff.
+
+# Office Hours
+
+Matt: Mondays 2-3:30pm in 313 Malone
+Alishah: Wednesdays 2-3:30pm in 216 Malone
+CA: TBA
+
+Additional Office Hours may be available upon request.
 
 # Grading criteria
 
@@ -19,7 +31,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 Written assignments will be graded probabilistically. This means that not all homework questions will be graded, but specific (student, problem number) pairs will be selected using a cryptographically-secure pseudorandom number generator. Your overall homework grade will be based on the grades for these questions, and *only* these questions.
 
-There is no scheduled final exam for this course. Examinations will include two *in class* midterm exams. However: at the instructor's sole discretion one of the in-class midterm exams may be substituted for a final exam (during the scheduled exam period). This will be announced during the second half of the semester. Thus, students are expected to maintain availability to take the final exam during the scheduled finals period, unless the instructor excuses them.
+There is no scheduled final exam for this course. Examinations will include one *in class* midterm exam. However: at the instructor's sole discretion one of the in-class midterm exams may be substituted for a final exam (during the scheduled exam period). This will be announced during the second half of the semester. Thus, students are expected to maintain availability to take the final exam during the scheduled finals period, unless the instructor excuses them.
 
 Except where explicitly noted, all assignments are to be completed *individually* by students. You are bound by the CS [academic integrity code](https://www.cs.jhu.edu/academic-integrity-code/).
  
@@ -27,14 +39,16 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### 8/30: Introduction  
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
-* [Cloud recording](https://wse.zoom.us/rec/share/iy1BitDLfkr8k905U3tOSJK8EiyuICWyIbFdjLhvasORco9CxLllK80DcmnKVED0.RYOCp-IbHrhkc2j0?startTime=1630339345000)
+* [Matt Cloud recording](https://wse.zoom.us/rec/share/iy1BitDLfkr8k905U3tOSJK8EiyuICWyIbFdjLhvasORco9CxLllK80DcmnKVED0.RYOCp-IbHrhkc2j0?startTime=1630339345000)
+* [Alishah Cloud Recording](https://wse.zoom.us/rec/play/PKf4sMIZRv3DF9UGD03p7PQchSed6YN_80V_rb62zeNCNXlnig1ym5PfmEZLAHknlBXEtQOv8faN9fDd.huGkMduzUGIbwJzu)
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Intro.pdf)
 
 ### 9/1: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * [Assignment 1 is released (Due Sept. 20)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)".
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-1.pdf)
-* [Cloud recording](https://wse.zoom.us/rec/share/ByCFi2hUndMisrQUYQO60QuRbeE65103_PCrsHMwchRlGUHtQMy-qhW_NYszI5Gm.wsCfpvnsI9QH5hUw?startTime=1630511903000)
+* [Matt Cloud recording](https://wse.zoom.us/rec/share/ByCFi2hUndMisrQUYQO60QuRbeE65103_PCrsHMwchRlGUHtQMy-qhW_NYszI5Gm.wsCfpvnsI9QH5hUw?startTime=1630511903000)
+* [Alishah Cloud Recording](https://wse.zoom.us/rec/share/CA0bpDYiEGLupJicHCfFlr5lZi3GIBhOBEVmNQmumXHEi_n9IGPgY4cXC3OV6_xb.omjJatPiC1fylK8L)
 
 ### 9/8: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
