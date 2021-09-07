@@ -15,9 +15,9 @@ Important course information will be sent through Piazza and the course page her
 
 # Office Hours
 
-Matt: Mondays 2-3:30pm in 313 Malone
-Alishah: Wednesdays 2-3:30pm in 216 Malone
-CA: TBA
+* Matt: Mondays 2-3:30pm in 313 Malone
+* Alishah: Wednesdays 2-3:30pm in 216 Malone
+* CA: TBA
 
 Additional Office Hours may be available upon request.
 
