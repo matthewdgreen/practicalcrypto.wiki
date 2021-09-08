@@ -55,6 +55,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
 Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
+* [Matt Cloud recording](https://wse.zoom.us/rec/share/ksuQ-RoZ_t1wP4jygjVDOEWwBBacfYceM1HZxA24hY_knd0S_EtovWDNKKieiL6t.-Pxcj2-dTl47HKWi?startTime=1631116787000)
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
