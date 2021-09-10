@@ -40,23 +40,33 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### 8/30: Introduction  
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
-* [Matt Cloud recording](https://wse.zoom.us/rec/share/iy1BitDLfkr8k905U3tOSJK8EiyuICWyIbFdjLhvasORco9CxLllK80DcmnKVED0.RYOCp-IbHrhkc2j0?startTime=1630339345000)
-* [Alishah Cloud Recording](https://wse.zoom.us/rec/play/PKf4sMIZRv3DF9UGD03p7PQchSed6YN_80V_rb62zeNCNXlnig1ym5PfmEZLAHknlBXEtQOv8faN9fDd.huGkMduzUGIbwJzu)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Intro.pdf)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/iy1BitDLfkr8k905U3tOSJK8EiyuICWyIbFdjLhvasORco9CxLllK80DcmnKVED0.RYOCp-IbHrhkc2j0?startTime=1630339345000)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Intro.pdf)
+* Section 601.645
+  * [Cloud Recording](https://wse.zoom.us/rec/play/PKf4sMIZRv3DF9UGD03p7PQchSed6YN_80V_rb62zeNCNXlnig1ym5PfmEZLAHknlBXEtQOv8faN9fDd.huGkMduzUGIbwJzu)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Intro.pdf)
 
 ### 9/1: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * [Assignment 1 is released (Due Sept. 20)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](http://cacr.uwaterloo.ca/hac/about/chap7.pdf)".
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-1.pdf)
-* [Matt Cloud recording](https://wse.zoom.us/rec/share/ByCFi2hUndMisrQUYQO60QuRbeE65103_PCrsHMwchRlGUHtQMy-qhW_NYszI5Gm.wsCfpvnsI9QH5hUw?startTime=1630511903000)
-* [Alishah Cloud Recording](https://wse.zoom.us/rec/share/CA0bpDYiEGLupJicHCfFlr5lZi3GIBhOBEVmNQmumXHEi_n9IGPgY4cXC3OV6_xb.omjJatPiC1fylK8L)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/CA0bpDYiEGLupJicHCfFlr5lZi3GIBhOBEVmNQmumXHEi_n9IGPgY4cXC3OV6_xb.omjJatPiC1fylK8L)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1.pdf)
+* Section 601.645
+  * [Cloud Recording](https://wse.zoom.us/rec/share/ByCFi2hUndMisrQUYQO60QuRbeE65103_PCrsHMwchRlGUHtQMy-qhW_NYszI5Gm.wsCfpvnsI9QH5hUw?startTime=1630511903000)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-1.pdf)
 
 ### 9/8: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
 Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
-* [Matt Cloud recording](https://wse.zoom.us/rec/share/ttk86jlHCne3oEPi4dqIAPw0Ynj6qLGbTrXwPFUBKYozpe17N0IDTKJlGDVpIX7Y.OidHPMol0ehgS_FA?startTime=1631116611000) 
-* [Alishah Cloud recording](https://wse.zoom.us/rec/share/ksuQ-RoZ_t1wP4jygjVDOEWwBBacfYceM1HZxA24hY_knd0S_EtovWDNKKieiL6t.-Pxcj2-dTl47HKWi?startTime=1631116787000)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/ttk86jlHCne3oEPi4dqIAPw0Ynj6qLGbTrXwPFUBKYozpe17N0IDTKJlGDVpIX7Y.OidHPMol0ehgS_FA?startTime=1631116611000)
+  * [Slides]()
+* Section 601.645
+  * [Cloud Recording](https://wse.zoom.us/rec/share/ksuQ-RoZ_t1wP4jygjVDOEWwBBacfYceM1HZxA24hY_knd0S_EtovWDNKKieiL6t.-Pxcj2-dTl47HKWi?startTime=1631116787000)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_contd.pdf)
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
