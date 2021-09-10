@@ -63,7 +63,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
 * Section 601.445
   * [Cloud recording](https://wse.zoom.us/rec/share/ttk86jlHCne3oEPi4dqIAPw0Ynj6qLGbTrXwPFUBKYozpe17N0IDTKJlGDVpIX7Y.OidHPMol0ehgS_FA?startTime=1631116611000)
-  * [Slides]()
+  * [Slides]
 * Section 601.645
   * [Cloud Recording](https://wse.zoom.us/rec/share/ksuQ-RoZ_t1wP4jygjVDOEWwBBacfYceM1HZxA24hY_knd0S_EtovWDNKKieiL6t.-Pxcj2-dTl47HKWi?startTime=1631116787000)
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_contd.pdf)
