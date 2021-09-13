@@ -16,8 +16,8 @@ Important course information will be sent through Piazza and the course page her
 
 # Office Hours
 
-* Matt: Mondays 2-3:30pm in 313 Malone
-* Alishah: Wednesdays 2-3:30pm in 216 Malone
+* Matt: Wednesdays 2-3:30pm in 313 Malone
+* Alishah: Mondays 2-3:30pm in 216 Malone
 * CA: TBA
 
 Additional Office Hours may be available upon request.
@@ -63,15 +63,20 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](http://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
 * Section 601.445
   * [Cloud recording](https://wse.zoom.us/rec/share/ttk86jlHCne3oEPi4dqIAPw0Ynj6qLGbTrXwPFUBKYozpe17N0IDTKJlGDVpIX7Y.OidHPMol0ehgS_FA?startTime=1631116611000)
-  * [Slides]
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
 * Section 601.645
   * [Cloud Recording](https://wse.zoom.us/rec/share/ksuQ-RoZ_t1wP4jygjVDOEWwBBacfYceM1HZxA24hY_knd0S_EtovWDNKKieiL6t.-Pxcj2-dTl47HKWi?startTime=1631116787000)
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_contd.pdf)
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
-* [Slides (complete deck for past days)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
-* [Cloud recording (Matt)](https://wse.zoom.us/rec/share/eFJkxRsk_d8NsiDOszNFifPvp_OSoGPsbXl-BCA3_EDRzY7Wjwim89bSC3UnF738.fcSlO5An1p7gJ5s9?startTime=1631549012000)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/2y-YyUTvsJ9grWSgttXKlEgnEuyWIYO3hFwWSfCI3WJtalwd6uhWz6eyV6lyXI1F.jekhuUW_4j8DfBrq)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_final.pdf)
+* Section 601.645
+  * [Cloud Recording](https://wse.zoom.us/rec/share/eFJkxRsk_d8NsiDOszNFifPvp_OSoGPsbXl-BCA3_EDRzY7Wjwim89bSC3UnF738.fcSlO5An1p7gJ5s9?startTime=1631549012000)
+  * [Slides (complete deck for past days)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
+ 
 
 ### 9/15: Intro to Public Key Crypto Mathematics 
 * Reading: TBD
