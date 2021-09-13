@@ -70,6 +70,8 @@ Asymmetric Crypto Primitives (5.7 in online version).
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
+* [Slides (complete deck for past days)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
+* [Cloud recording (Matt)](https://wse.zoom.us/rec/share/eFJkxRsk_d8NsiDOszNFifPvp_OSoGPsbXl-BCA3_EDRzY7Wjwim89bSC3UnF738.fcSlO5An1p7gJ5s9?startTime=1631549012000)
 
 ### 9/15: Intro to Public Key Crypto Mathematics 
 * Reading: TBD
