@@ -17,7 +17,7 @@ The goal of this project is to have an opportunity to explore a research topic i
 
 ## Groups
 
-Groups should be of 2-4 students. Piazza has a group finding tool and let us know if you are having difficulty finding a group. Single person groups require instructor approval.
+Groups should be of 2-4 students, preferably from the same section (everyone either all from 445 or 645). Piazza has a group finding tool and let us know if you are having difficulty finding a group. Single person groups require instructor approval.
 
 ## Proposal
 
