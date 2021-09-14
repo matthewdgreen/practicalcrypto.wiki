@@ -69,6 +69,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_contd.pdf)
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
+* [Weekly HW 1 is released (Due Sept. 22)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly1.pdf)
 * Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
 * Section 601.445
   * [Cloud recording](https://wse.zoom.us/rec/share/2y-YyUTvsJ9grWSgttXKlEgnEuyWIYO3hFwWSfCI3WJtalwd6uhWz6eyV6lyXI1F.jekhuUW_4j8DfBrq)
