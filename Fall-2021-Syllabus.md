@@ -18,7 +18,7 @@ Important course information will be sent through Piazza and the course page her
 
 * Matt: Wednesdays 2-3:30pm in 313 Malone
 * Alishah: Mondays 2-3:30pm in 216 Malone
-* CA: TBA
+* Rohit Bhat (CA): Thursdays 2-3:30pm in 216 Malone
 
 Additional Office Hours may be available upon request.
 
