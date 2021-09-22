@@ -82,11 +82,22 @@ Asymmetric Crypto Primitives (5.7 in online version).
   * [Slides (complete deck for past days)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
  
 
-### 9/15: Intro to Public Key Crypto Mathematics 
-* Reading: TBD
+### 9/15: Intro to Cryptographic Primitives IV (Public-key crypto I)
+* [Project Proposals (Due Oct. 6)](https://github.com/matthewdgreen/practicalcrypto/wiki/Course-Project)
+* Reading: Boneh-Shoup Appendix A
+* Section 601.445
+  * [Cloud recording]()
+  * [Slides]()
+* Section 601.645
+  * [Cloud Recording](https://wse.zoom.us/rec/share/iny_I-ZPoYoRfNp0TI7_BLon0B-0NnQGLyofS0GRClZ5dP6Tn1gh4pQNBOZhb0dx.Nmn1Iaodl5EIK76a)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2.pdf)
 
-### 9/20: Intro to Cryptographic Primitives IV (Public-key crypto I)
+
+### 9/20: Intro to Public Key Crypto Mathematics
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
+* Both Sections
+  * [Cloud recording](https://wse.zoom.us/rec/share/orESOwxRX2q6tfs8qz0ckSE6bQYSH1SzQHQWJ1v8SRs-iY8B9gvuaPRzk-SkfPjE.VGika7fqWJgtWZCc)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Math.pdf)
 
 ### 9/22: Crypto Primitives V (Public-key crypto cont'd II)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
