@@ -86,8 +86,8 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * [Project Proposals (Due Oct. 6)](https://github.com/matthewdgreen/practicalcrypto/wiki/Course-Project)
 * Reading: Boneh-Shoup Appendix A
 * Section 601.445
-  * [Cloud recording]()
-  * [Slides]()
+  * [Cloud recording]
+  * [Slides]
 * Section 601.645
   * [Cloud Recording](https://wse.zoom.us/rec/share/iny_I-ZPoYoRfNp0TI7_BLon0B-0NnQGLyofS0GRClZ5dP6Tn1gh4pQNBOZhb0dx.Nmn1Iaodl5EIK76a)
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2.pdf)
