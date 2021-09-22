@@ -101,6 +101,12 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 9/22: Crypto Primitives V (Public-key crypto cont'd II)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/gvLFIbigDLmsVpuhV7B7iLdd7HYfgX1YEKKn8gYAfGIA-pqIVqVl8YMMrolP6cwf.e8B6AxLZ43EWlPug)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2_contd.pdf)
+* Section 601.645
+  * [Cloud Recording]
+  * [Slides]
 
 ### 9/27: Intro to Elliptic Curve Crypto
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
