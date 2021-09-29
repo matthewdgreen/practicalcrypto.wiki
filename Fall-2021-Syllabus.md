@@ -109,7 +109,15 @@ Asymmetric Crypto Primitives (5.7 in online version).
   * [Slides]
 
 ### 9/27: Intro to Elliptic Curve Crypto
+* [Weekly HW 2 is released (Due Oct. 5)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly2.pdf)
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/HckfIUpf971Tgw9b3myYdklwFksSZJRwv3qmHYM2ggNDzGyVoU_7_2IWJJDU6DYl.vLm66nfEb_dinaaM)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/ECC.pdf)
+* Section 601.645
+  * [Cloud Recording]
+  * [Slides]
+ 
 
 ### 9/29: Protocols I: TLS
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
