@@ -121,16 +121,33 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 9/29: Protocols I: TLS
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
+* Section 601.445
+  * [Cloud recording](https://wse.zoom.us/rec/share/eSLLchkApDpU0BUrdKN4VFif6oTysXtcIrQ1pNXNuu0xN7OSlHLjrMR9o8A4mQ7m.lE_2k58oxvbVA4qk)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
+* Section 601.645
+  * [Cloud Recording]
+  * [Slides]
 
-### 10/4: Protocols II: Signal
-* [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
+### 10/4: Protocols II: TLS Continued
+* Reading: [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
+* Section 601.445
+  * [Cloud recording]
+  * [Slides]
+* Section 601.645
+  * [Cloud Recording](https://wse.zoom.us/rec/share/7IytKGmX6QzFXQdCsxMiO9ESIAhJiMkrnlKga0FT6EadcgZFIFyaeu3WYc0x_sc.7KfLldM-bSmJIUm8)
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
 
-### 10/6: Protocols 3
-* Reading:
+### 10/6: Protocols 3: TLS Attacks
+* [Cloud recording]
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
 
-### 10/11: Side Channels I
+### 10/11: Protocols 4: Signal
+* [Assignment 2 is released (Due Oct. 26)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment2/hw2.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/rZu15inICKLiWDFK1oFLtgHl_ygZeYfv49pZG3pZ9PBQBbIR7zgrnx7-rAUPGIGG.t1KTQw5g-r4OTuQD)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Signal.pdf)
 
-### 10/13: Side Channels II
+### 10/13: Side Channels I
+* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf) 
 
 ### 10/18: Multi-Party Computation and Private Computation 
 
