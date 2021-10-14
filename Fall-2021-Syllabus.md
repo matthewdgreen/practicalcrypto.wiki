@@ -30,12 +30,10 @@ Additional Office Hours may be available upon request.
 * Class project (20% of grade)
 * Class participation (10% of grade)
 
-Written assignments will be graded probabilistically. This means that not all homework questions will be graded, but specific (student, problem number) pairs will be selected using a cryptographically-secure pseudorandom number generator. Your overall homework grade will be based on the grades for these questions, and *only* these questions.
-
 Late days: You will be provided a total of 120 late hours (the equivalent of 5 days) without penalty. We will be able to track these through gradescope. You will be responsible for not exceeding your allotment of late days, we will not accept assignments after you have used all of your late days (and they will receive a 0). Exceptions and extensions can be given
 in exceptional circumstances; please contact the course instructor to discuss your circumstances. 
 
-There is no scheduled final exam for this course. Examinations will include one *in class* midterm exam. However: at the instructor's sole discretion one of the in-class midterm exams may be substituted for a final exam (during the scheduled exam period). This will be announced during the second half of the semester. Thus, students are expected to maintain availability to take the final exam during the scheduled finals period, unless the instructor excuses them.
+There is no scheduled final exam for this course. Examinations will include one *in class* midterm exam. 
 
 Except where explicitly noted, all assignments are to be completed *individually* by students. You are bound by the CS [academic integrity code](https://www.cs.jhu.edu/academic-integrity-code/).
  
