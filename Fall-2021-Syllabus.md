@@ -147,9 +147,10 @@ Asymmetric Crypto Primitives (5.7 in online version).
 ### 10/13: Side Channels I
 * Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf) 
 
-### 10/18: Multi-Party Computation and Private Computation 
+### 10/18:  Side Channels II
+* Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
 
-### 10/20: MPC and Private Computation
+### 10/20: Multi-Party Computation and Private Computation
 
 ### 10/25: MPC and Private Computation II
 
