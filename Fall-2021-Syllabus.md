@@ -85,7 +85,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * Reading: Boneh-Shoup Appendix A
 * Section 601.445
   * [Cloud recording]
-  * [Slides]
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
 * Section 601.645
   * [Cloud Recording](https://wse.zoom.us/rec/share/iny_I-ZPoYoRfNp0TI7_BLon0B-0NnQGLyofS0GRClZ5dP6Tn1gh4pQNBOZhb0dx.Nmn1Iaodl5EIK76a)
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2.pdf)
@@ -104,7 +104,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2_contd.pdf)
 * Section 601.645
   * [Cloud Recording]
-  * [Slides]
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
 
 ### 9/27: Intro to Elliptic Curve Crypto
 * [Weekly HW 2 is released (Due Oct. 5)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly2.pdf)
@@ -130,7 +130,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * Reading: [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
 * Section 601.445
   * [Cloud recording]
-  * [Slides]
+  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Protocols.pdf)
 * Section 601.645
   * [Cloud Recording](https://wse.zoom.us/rec/share/7IytKGmX6QzFXQdCsxMiO9ESIAhJiMkrnlKga0FT6EadcgZFIFyaeu3WYc0x_sc.7KfLldM-bSmJIUm8)
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
@@ -145,12 +145,19 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Signal.pdf)
 
 ### 10/13: Side Channels I
-* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf) 
+* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
+* [Cloud recording]
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel.pdf) 
 
 ### 10/18:  Side Channels II
-* Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
+* [Cloud recording]
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel2.pdf) 
 
 ### 10/20: Multi-Party Computation and Private Computation
+* [Weekly HW 3 is released (Due Oct. 28)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
+* Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
+* [Cloud recording](https://wse.zoom.us/rec/share/fP4PgYMvLBfASxlP3WT9c2BfjRbXH46DPny5BXnKKDyoV2CXmk7WwFtwXc71o-4H.IpodU_NGVuhtyQHN)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC.pdf)
 
 ### 10/25: MPC and Private Computation II
 
