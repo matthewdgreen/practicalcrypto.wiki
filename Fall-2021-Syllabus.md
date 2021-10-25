@@ -136,7 +136,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
 
 ### 10/6: Protocols 3: TLS Attacks
-* [Cloud recording]
+* [Cloud recording](https://wse.zoom.us/rec/share/ABKsBr05-9dddya2AWWjvxLZ-qMXm0pRed_Pgq1MWuCJCkmMKnlv0n2JzyuXArL7.DSvmHGuONz1z1qo_?startTime=1633536069000)
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
 
 ### 10/11: Protocols 4: Signal
@@ -146,17 +146,17 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 10/13: Side Channels I
 * Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
-* [Cloud recording]
+* [Cloud recording](https://wse.zoom.us/rec/share/1jNMb2zzuaEXcVw8xM-DdXKraqQdbnUsWi9sJYrhgxSwUWoF6-PjF4A0uQieVy58.SqS1KxcQUnRdaOcV?startTime=1634141039000)
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel.pdf) 
 
 ### 10/18:  Side Channels II
-* [Cloud recording]
+* [Cloud recording](https://wse.zoom.us/rec/share/QtN_P6WBX8EL0-d26ngivFI3G_r7mfumC-tUkb7zQXMXkdUDzi3nrLDQzNNNB2UL.LKKfOnn9EUGeFiAL?startTime=1634572828000)
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel2.pdf) 
 
 ### 10/20: Multi-Party Computation and Private Computation
 * [Weekly HW 3 is released (Due Oct. 28)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
 * Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
-* [Cloud recording](https://wse.zoom.us/rec/share/fP4PgYMvLBfASxlP3WT9c2BfjRbXH46DPny5BXnKKDyoV2CXmk7WwFtwXc71o-4H.IpodU_NGVuhtyQHN)
+* [Cloud recording](https://wse.zoom.us/rec/share/kFORkZQ-kISUz0_8UinX1aVN69IqveQ_XQLFaaL4V91QaQMl090i-9mWATSPRhkB.nOAEhO8qT-hCJzYa?startTime=1634745298000)
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC.pdf)
 
 ### 10/25: MPC and Private Computation II
