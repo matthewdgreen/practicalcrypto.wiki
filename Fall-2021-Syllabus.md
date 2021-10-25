@@ -160,6 +160,8 @@ Asymmetric Crypto Primitives (5.7 in online version).
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC.pdf)
 
 ### 10/25: MPC and Private Computation II
+* [Cloud recording](https://wse.zoom.us/rec/share/jlZqMVuhaNirdwXMClPixphmdeN-h7AA422LSvm5TnOztr38XpV6qsXt-5BnaNqq.y-GAeCEHgxIuTWA3)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC_2.pdf)
 
 ### 10/27: Tor and Anonymity 
 
