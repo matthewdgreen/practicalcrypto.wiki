@@ -168,12 +168,16 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 11/1: MIDTERM (in class)
 
-### 11/3: Zero knowledge proofs I
+### 11/3: MPC and Private Computation IV
+* [Cloud recording](https://wse.zoom.us/rec/share/BI78XYSjMxkTQe-MpaypXDMC779byDrAQNZEIdLHp7zWfI-kySAEEJ0Fv_ZX9Mvw.tcUOqOjVxSVROVop)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/MPC.pdf)
 
-### 11/8: Zero knowledge proofs II + Schnorr signatures
-* [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
+### 11/8: MPC and Private Computation V
+* [Cloud recording](https://wse.zoom.us/rec/share/gGsHohuuwFqQZKA3ACM_8_ulg8QFNF2p7MbpSDKFSuOGcNZjQ8EdfpPmHpR6cMAQ.KrxlbGzc1yfRXvlg)
+* [Slides]https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC_final.pdf
 
 ### 11/10: Cryptocurrency
+* [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
 
 ### 11/15: Post-quantum crypto I
 
