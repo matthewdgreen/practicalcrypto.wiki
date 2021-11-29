@@ -191,7 +191,7 @@ Asymmetric Crypto Primitives (5.7 in online version).
 ### 11/24: THANKSGIVING BREAK
 
 ### 11/29: No Class
-* [Optional HW is released (Due Dec. 6)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
+* [Optional HW is released (Due Dec. 6)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/optional.pdf)
 
 ### 12/1: Project presentations I
 
