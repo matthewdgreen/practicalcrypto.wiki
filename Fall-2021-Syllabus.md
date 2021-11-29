@@ -174,20 +174,23 @@ Asymmetric Crypto Primitives (5.7 in online version).
 
 ### 11/8: MPC and Private Computation V
 * [Cloud recording](https://wse.zoom.us/rec/share/gGsHohuuwFqQZKA3ACM_8_ulg8QFNF2p7MbpSDKFSuOGcNZjQ8EdfpPmHpR6cMAQ.KrxlbGzc1yfRXvlg)
-* [Slides]https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC_final.pdf
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC_final.pdf)
 
-### 11/10: Cryptocurrency
-* [Satoshi's Bitcoin Paper](https://bitcoin.org/bitcoin.pdf)
+### 11/10: Tor I
+* [Cloud recording](https://wse.zoom.us/rec/share/pEFVewffNSTk3jGRIilRGLjZ7B2YZ67nipJL0HusQfx9_6N2oLRtgVL4IuFHk73w.EZ5GcDA3iFZ3feJZ)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Tor_1.pdf)
 
-### 11/15: Post-quantum crypto I
+### 11/15: Tor 2
+* [Cloud recording](https://wse.zoom.us/rec/share/tP3hKVOUclX6uDVW_Sk32pFaWXeyOE3Dd5ruCBeTSYaEjhixkj3e_JjBqk4SLb5g.itqxCrytPzjylwKP)
 
-### 11/17: Post-quantum crypto II
+### 11/17: Back Doors
+* [Cloud recording](https://wse.zoom.us/rec/share/0sXz90qu4dmxhqAFfHvHspR9Y0HE_GOvpD8VWiVazG3YISPhs_gv7tsrQFdZUrvw.79kYV5N06Pi8WBBe)
 
 ### 11/22: THANKSGIVING BREAK
 
 ### 11/24: THANKSGIVING BREAK
 
-### 11/29: TBD
+### 11/29: No Class
 
 ### 12/1: Project presentations I
 
