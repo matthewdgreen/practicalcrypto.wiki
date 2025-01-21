@@ -1,0 +1,123 @@
+_Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
+
+# Instructor and TA
+
+Instructor: Matthew Green
+TA: Aditya Hegde
+
+# Textbooks and Resources:
+
+* Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.5**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf) (PDFs available online)
+* Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
+* _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](https://cacr.uwaterloo.ca/hac/) (PDFs available online)
+
+* Class Piazza: https://piazza.com/class/m66waovl2h32vg
+* Turn in assignments via Gradescope
+
+# Communication
+
+Important course information will be sent through [https://piazza.com/class/m66waovl2h32vg/post/6](Piazza) and the course page here will be updated to reflect that information. Piazza is the best method to contact instructor. We will try to respond to questions within 48 hours, though we hope to make this more prompt with the hiring of additional course support staff.
+
+# Office Hours
+
+* Matt: Wednesdays 1:30-2:45pm in 313 Malone
+* Aditya: TBD
+
+Additional Office Hours may be available upon request.
+
+# Grading criteria
+
+* In-class quizzes (20% of grade)
+* Written/programming assignments (40% of grade)
+* Midterm and final exams (35% of grade, combined)
+* Class participation (5% of grade)
+
+Late days: You will be provided a total of 120 late hours (the equivalent of 5 days) without penalty. We will be able to track these through gradescope. You will be responsible for not exceeding your allotment of late days, we will not accept assignments after you have used all of your late days (and they will receive a 0). Exceptions and extensions can be given
+in exceptional circumstances; please contact the course instructor to discuss your circumstances. 
+
+The midterm will be given in class. The final exam will be given during the scheduled exam time. Quizzes will be given in class. 
+
+Except where explicitly noted, all assignments are to be completed *individually* by students. You are bound by the CS [academic integrity code](https://www.cs.jhu.edu/academic-integrity-code/).
+ 
+# Course Schedule
+
+### January 22: Introduction  
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, from chapter start through the end of Section 2.1
+* Assignment 1 will be released on **Friday, January 24**
+
+### January 27: Intro to Cryptographic Primitives I (Symmetric key crypto)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, Sections 2.2 through 2.2.2 and section 2.3.1
+
+### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
+* Optional reading: [Stinson-Paterson](https://www.ic.unicamp.br/~rdahab/cursos/mo421-mc889/Welcome_files/Stinson-Paterson_CryptographyTheoryAndPractice-CRC%20Press%20%282019%29.pdf) Chapter 2.2.3, Index of Coincidence and Cryptanalysis of Vigenere
+ 
+### February 3: Intro to Cryptographic Primitives III (Symmetric key crypto continued)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
+
+### February 5: Intro to Cryptographic Primitives IV (Public-key crypto I)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
+
+### February 10: Intro to Public Key Crypto Mathematics
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.3 (RSA)
+* Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
+
+### February 12: Crypto Primitives V (Public-key crypto cont'd II)
+* [Project Proposals (Due February 21)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.4 (Diffie-Hellman)
+* Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
+
+### February 17: Asymmetric Cryptography (finished)/Protocols
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 15 (start) through Section 15.4
+
+### February 19: Protocols I, TLS
+* Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
+
+### February 24: Protocols II, TLS Continued
+* Reading: [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
+
+### February 26: Protocols 3: TLS Attacks
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 21.10 (TLS session startup)
+
+### March 3: Protocols 4, Signal
+* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
+* Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
+
+### March 5: Side Channels I
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
+
+### March 10: Side Channels II/Hardware
+* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
+
+### March 12: MIDTERM (in class)
+
+### March 17: Spring break, no class
+
+### March 19: Spring break, no class
+
+### March 24: Multi-Party Computation and Private Computation I
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 22.1 (Shamir Secret Sharing)
+
+### March 26: MPC and Private Computation II
+* Reading: Garbled Circuits, a primer
+
+### March 31: MPC and Private Computation III
+
+### April 2: MPC and Private Computation IV
+
+### April 7: Tor and Anonymity I
+* Reading: [Tor: A second generation onion router](https://www.usenix.org/legacy/publications/library/proceedings/sec04/tech/full_papers/dingledine/dingledine.pdf)
+
+### April 9: Tor and Anonymity II
+* Reading: [Traffic analysis on iCloud Private Relay](https://people.cs.umass.edu/~amir/papers/AsiaCCS23-Private-Relay.pdf)
+
+### April 14: Cryptographic Back Doors
+* Reading: [A systematic analysis of the Juniper Dual EC Incident](https://eprint.iacr.org/2016/376.pdf)
+
+### April 16: Zero-Knowledge
+
+### April 21: TBD
+
+### April 23: TBD
+
+### April 28: Paper presentations 
