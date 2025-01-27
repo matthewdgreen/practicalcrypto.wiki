@@ -21,7 +21,7 @@ Important course information will be sent through [https://piazza.com/class/m66w
 # Office Hours
 
 * Matt: Wednesdays 1:30-2:45pm in 313 Malone
-* Aditya: TBD
+* Aditya: Mondays 5:30-6:30pm in 216 Malone
 
 Additional Office Hours may be available upon request.
 
