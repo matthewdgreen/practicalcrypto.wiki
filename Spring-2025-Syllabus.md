@@ -1,29 +1,35 @@
 _Dates are subject to radical & arbitrary change. Reading assignments are due prior to beginning of the *subsequent* class._
 
-# Instructor and TA
+# Administrative
 
-Instructor: Matthew Green
-TA: Aditya Hegde
+**Instructor:** 
+- Matthew Green
+  - Office hours: Wednesdays 1:30-2:45pm in Malone 313
 
-# Textbooks and Resources:
+**Teaching Assistants:**
+  - Aditya Hegde
+    - Office hours: Mondays 5:30-6:30pm in Malone 216
+  - Zhengyu Liu
+
+**Course Assistant:**
+- Dorian Liu
+  - Office hours: Mondays 10:00-11:00AM in Malone 216
+
+Additional Office Hours may be available upon request. Please reach out on Piazza to schedule an appointment.
+
+**Discussion board:** Piazza ([https://piazza.com/class/m66waovl2h32vg](https://piazza.com/class/m66waovl2h32vg))
+
+**Assignment submission:** Gradescope (Entry code: **PY7G2W**)
+
+# Textbooks and Resources
 
 * Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.5**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf) (PDFs available online)
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](https://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
-* Class Piazza: https://piazza.com/class/m66waovl2h32vg
-* Turn in assignments via Gradescope
-
 # Communication
 
-Important course information will be sent through [https://piazza.com/class/m66waovl2h32vg/post/6](Piazza) and the course page here will be updated to reflect that information. Piazza is the best method to contact instructor. We will try to respond to questions within 48 hours, though we hope to make this more prompt with the hiring of additional course support staff.
-
-# Office Hours
-
-* Matt: Wednesdays 1:30-2:45pm in 313 Malone
-* Aditya: Mondays 5:30-6:30pm in 216 Malone
-
-Additional Office Hours may be available upon request.
+Important course information will be sent through [Piazza](https://piazza.com/class/m66waovl2h32vg) and the course page here will be updated to reflect that information. Piazza is the best method to contact the instructor and course staff.
 
 # Grading criteria
 
@@ -32,8 +38,7 @@ Additional Office Hours may be available upon request.
 * Midterm and final exams (35% of grade, combined)
 * Class participation (5% of grade)
 
-Late days: You will be provided a total of 120 late hours (the equivalent of 5 days) without penalty. We will be able to track these through gradescope. You will be responsible for not exceeding your allotment of late days, we will not accept assignments after you have used all of your late days (and they will receive a 0). Exceptions and extensions can be given
-in exceptional circumstances; please contact the course instructor to discuss your circumstances. 
+**Late days:** You will be provided a total of _120 late hours_ (the equivalent of 5 days) without penalty. We will be able to track these through Gradescope. You will be responsible for not exceeding your allotment of late days, we will not accept assignments after you have used all of your late days (and they will receive a 0). Exceptions and extensions can be given in exceptional circumstances; please contact the course instructor to discuss your circumstances. 
 
 The midterm will be given in class. The final exam will be given during the scheduled exam time. Quizzes will be given in class. 
 
