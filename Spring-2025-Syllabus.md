@@ -61,6 +61,8 @@ Except where explicitly noted, all assignments are to be completed *individually
  
 ### February 3: Intro to Cryptographic Primitives III (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto3.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/CH_4BMPtjISu7Nt5ppwFMpUi2uYLEuojQq0g7xQL5CZDAUog4PNEaTCzbeS3iDdw.HukDi5bEtEVz8uhT?startTime=1738612950000)
 
 ### February 5: Intro to Cryptographic Primitives IV (Public-key crypto I)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
