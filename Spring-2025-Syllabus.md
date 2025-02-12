@@ -70,6 +70,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### February 10: Intro to Public Key Crypto Mathematics
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.3 (RSA)
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_5_1.pdf)
 
 ### February 12: Crypto Primitives V (Public-key crypto cont'd II)
 * [Project Proposals (Due February 21)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
