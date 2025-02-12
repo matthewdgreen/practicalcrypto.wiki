@@ -95,10 +95,10 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### March 5: Side Channels I
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
 
-### March 10: Side Channels II/Hardware
-* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
+### March 10: MIDTERM (in class)
 
-### March 12: MIDTERM (in class)
+### March 12: Side Channels II/Hardware
+* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
 
 ### March 17: Spring break, no class
 
