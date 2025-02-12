@@ -73,7 +73,6 @@ Except where explicitly noted, all assignments are to be completed *individually
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_5_1.pdf)
 
 ### February 12: Crypto Primitives V (Public-key crypto cont'd II)
-* [Project Proposals (Due February 21)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.4 (Diffie-Hellman)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
 
