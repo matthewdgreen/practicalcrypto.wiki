@@ -66,31 +66,39 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### February 5: Intro to Cryptographic Primitives IV (More symmetric key, Public-key crypto I)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto3.pdf)
+* Recording [https://wse.zoom.us/rec/share/hlUl-8l_-cqSgxgPV1uiJzFqps7YrXTZOWQQao1t5rqmxFfmVcaHWRLPYAggfVwH.qo_oHbt50EWec0we?startTime=1738785510000]
 
 ### February 10: Intro to Public Key Crypto Mathematics
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.3 (RSA)
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_5_1.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_4.pdf)
 
 ### February 12: Crypto Primitives V (Public-key crypto cont'd II)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.4 (Diffie-Hellman)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_5.pdf)
 
-### February 17: Asymmetric Cryptography (finished)/Protocols
+### February 17: Asymmetric Cryptography 
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 15 (start) through Section 15.4
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_6.pdf)
 
-### February 19: Protocols I, TLS
+### February 19: Asymmetric Cryptography 
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_7.pdf)
 
-### February 24: Protocols II, TLS Continued
+### February 24: Asymmetric Cryptography
 * Reading: [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_8.pdf)
 
 ### February 26: Protocols 3: TLS Attacks
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 21.10 (TLS session startup)
+* (Class was cancelled.)
 
-### March 3: Protocols 4, Signal
+### March 3: Protocols 4
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 * Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Protocols_1.pdf)
 
 ### March 5: Side Channels I
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
