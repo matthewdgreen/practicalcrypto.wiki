@@ -106,6 +106,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### March 5: Protocols 2 / Review
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
+* [Review slides and iMessage](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Review%3A.pdf.pdf)
 
 ### March 10: MIDTERM (in class)
 
