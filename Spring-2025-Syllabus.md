@@ -59,7 +59,6 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
 * Optional reading: [Stinson-Paterson](https://www.ic.unicamp.br/~rdahab/cursos/mo421-mc889/Welcome_files/Stinson-Paterson_CryptographyTheoryAndPractice-CRC%20Press%20%282019%29.pdf) Chapter 2.2.3, Index of Coincidence and Cryptanalysis of Vigenere
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto_2.pdf)
-
  
 ### February 3: Intro to Cryptographic Primitives III (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
@@ -119,11 +118,12 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### March 19: Spring break, no class
 
-### March 24: Multi-Party Computation and Private Computation I
-* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 22.1 (Shamir Secret Sharing)
+### March 24: Side Channels III
 
-### March 26: MPC and Private Computation II
-* Reading: Garbled Circuits, a primer
+### March 26: MPC and Private Computation I
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 22.1 (Shamir Secret Sharing)
+* Optional Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Sections 23.1 and 23.2
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Secret_Sharing.pdf)
 
 ### March 31: MPC and Private Computation III
 
