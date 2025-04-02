@@ -118,16 +118,20 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### March 19: Spring break, no class
 
-### March 24: Side Channels III
+### March 24: Side Channels I
+[Lecture slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel.pdf)
+[Recording](https://wse.zoom.us/rec/share/hZjyULemw-cqAVYKdS4F4qbCBg-_FtNTohVQOCo-5NZMPxmQaEyJq88NxwC-lR7x._TUOFTOHbMqWBAP2?startTime=1742842834000)
 
 ### March 26: MPC and Private Computation I
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 22.1 (Shamir Secret Sharing)
 * Optional Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Sections 23.1 and 23.2
 * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Secret_Sharing.pdf)
 
-### March 31: MPC and Private Computation III
+### March 31: Side channels II
+* [Recording](https://wse.zoom.us/rec/share/jW-4AZeHptrjvU_HOwiCWnO4duk5M0j_LZ2AlirkkVm2tmfD4iw5GTCX7fq1_EhO.2NCFNQelUXiPRFYM?startTime=1743447496000)
 
-### April 2: MPC and Private Computation IV
+### April 2: Hardware
+* (Quiz at beginning of class)
 
 ### April 7: Tor and Anonymity I
 * Reading: [Tor: A second generation onion router](https://www.usenix.org/legacy/publications/library/proceedings/sec04/tech/full_papers/dingledine/dingledine.pdf)
