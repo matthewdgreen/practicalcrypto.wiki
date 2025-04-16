@@ -133,19 +133,20 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### April 2: Hardware
 * (Quiz at beginning of class)
 
-### April 7: Tor and Anonymity I
+### April 7: Physical security
 * Reading: [Tor: A second generation onion router](https://www.usenix.org/legacy/publications/library/proceedings/sec04/tech/full_papers/dingledine/dingledine.pdf)
 
-### April 9: Tor and Anonymity II
+### April 9: Physical security 
 * Reading: [Traffic analysis on iCloud Private Relay](https://people.cs.umass.edu/~amir/papers/AsiaCCS23-Private-Relay.pdf)
 
-### April 14: Cryptographic Back Doors
+### April 14: Class cancelled
 * Reading: [A systematic analysis of the Juniper Dual EC Incident](https://eprint.iacr.org/2016/376.pdf)
 
-### April 16: Zero-Knowledge
+### April 16: Provable security 
+* Reading: [Ross Anderson chapter on physical security](https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv3-ch18.pdf)
 
-### April 21: TBD
+### April 21: Provable security 
 
-### April 23: TBD
+### April 23: Post-quantum security 
 
-### April 28: Paper presentations 
+### April 28: TBD
