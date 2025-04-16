@@ -148,5 +148,6 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### April 21: Provable security 
 
 ### April 23: Post-quantum security 
+* Reading: [Rights Amplification in Master-Keyed Mechanical Locks](https://www.mattblaze.org/papers/mk.pdf)
 
-### April 28: TBD
+### April 28: Anonymity online 
