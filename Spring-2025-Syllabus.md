@@ -129,25 +129,32 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### March 31: Side channels II
 * [Recording](https://wse.zoom.us/rec/share/jW-4AZeHptrjvU_HOwiCWnO4duk5M0j_LZ2AlirkkVm2tmfD4iw5GTCX7fq1_EhO.2NCFNQelUXiPRFYM?startTime=1743447496000)
+[Lecture slides (same as prev class)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel.pdf)
 
-### April 2: Hardware
+### April 2: Side Channels cont'd
 * (Quiz at beginning of class)
+* [Recording](https://wse.zoom.us/rec/share/Vo5MeZslMLjqHiv5_1eDvCCev9hUWIUnw6WVChKDisx0006iPgRtTUB74EwWsTe-.fovk189Y7zFtSduT?startTime=1743620065000)
 
 ### April 7: Physical security
 * Reading: [Tor: A second generation onion router](https://www.usenix.org/legacy/publications/library/proceedings/sec04/tech/full_papers/dingledine/dingledine.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/PhysicalSecurity.pdf)
 
 ### April 9: Physical security 
 * Reading: [Traffic analysis on iCloud Private Relay](https://people.cs.umass.edu/~amir/papers/AsiaCCS23-Private-Relay.pdf)
+* [Recording](https://wse.zoom.us/rec/share/yYXbgfSJfiW7GRUm_DMnWkuoHDx3MBnURE4NRI1PJHOR_OCOVJDxVSAFUnh7LCyO.bOIcpO-irGB4p59h?startTime=1744225380000)
+* Optional reading: [Anderson Book, Physical Security](https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv3-ch18.pdf)
 
-### April 14: Class cancelled
+### April 14: Class cancelled (sick)
 * Reading: [A systematic analysis of the Juniper Dual EC Incident](https://eprint.iacr.org/2016/376.pdf)
 
-### April 16: Provable security 
+### April 16: Trusted Computing / Provable security 
 * Reading: [Ross Anderson chapter on physical security](https://www.cl.cam.ac.uk/archive/rja14/Papers/SEv3-ch18.pdf)
+* [Zoom experienced a suspicious global outage between 2:25pm and 4:12pm](https://status.zoom.us/incidents/pw9r9vnq5rvk), almost as though somebody wanted to be sure I could not record this class.
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/ProvableSecurity1.pdf)
 
-### April 21: Provable security 
+### April 21: Provable security II
 
-### April 23: Post-quantum security 
+### April 23: Post-quantum cryptography 
 * Reading: [Rights Amplification in Master-Keyed Mechanical Locks](https://www.mattblaze.org/papers/mk.pdf)
 
 ### April 28: Anonymity online 
