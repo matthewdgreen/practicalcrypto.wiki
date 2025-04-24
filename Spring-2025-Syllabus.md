@@ -156,5 +156,6 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### April 23: Post-quantum cryptography 
 * Reading: [Rights Amplification in Master-Keyed Mechanical Locks](https://www.mattblaze.org/papers/mk.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/PostQuantum.pdf)
 
 ### April 28: Anonymity online 
